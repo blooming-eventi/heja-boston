@@ -334,6 +334,167 @@ table tr:nth-child(n+11){animation-delay:1150ms}
 .overtext h2{animation-delay:800ms}
 .overtext .cap{animation-delay:1000ms}
 .shade{animation:bf-fade 1600ms ease-out both}
+.chapter > div:not([class]),.cover > div:not([class]){animation:bf-fade 1400ms ease-out both !important}
+@keyframes bf-out{to{opacity:0}}
+#close .close-white{animation:bf-fade 1600ms ease-out 900ms both,bf-out 1400ms ease-in-out 4900ms forwards !important}
+#close .close-ivory{animation:bf-fade 1600ms ease-in-out 4900ms both !important}
+#close .close-ivory img{animation:none !important}
+#close .close-veil{animation:bf-fade 1200ms ease-out both !important}
+.cover .center > *{animation:bf-rise-soft 1400ms cubic-bezier(.2,.7,.2,1) 700ms both}
+.cover .center > h1{animation-delay:900ms}
+.cover .center > div{transform-origin:center;animation:bf-draw 1200ms cubic-bezier(.65,0,.35,1) 1300ms both}
+.cover .center > p:last-child{animation-delay:1400ms}
+x-shape[kind="line"]{transform-origin:left center;animation:bf-draw 1200ms cubic-bezier(.65,0,.35,1) 500ms both}
+/* something moved by hand with translate: fade only, so it stays exactly where it was put */
+section [style*="translate:"]{animation-name:bf-fade !important}
+.eyebrow{color:var(--ink)}
+.eyebrow .enum{color:var(--gold)}
+#lighting .eyebrow,.dark .eyebrow,.overtext .eyebrow{color:#FBFAF8}
+#lighting .eyebrow .enum,.dark .eyebrow .enum,.overtext .eyebrow .enum{color:#D9C08A}
+#palette .label{white-space:normal;letter-spacing:2px}
+#palette .grid{width:1664px}
+table.spec{border-collapse:collapse}
+table.spec .thead{background:#D8D1C8}
+.id-font{display:flex;flex-direction:column;gap:2px}
+.toc{display:flex;flex-direction:column;gap:6px;border-top:1px solid #D8D1C8;padding-top:14px}
+.toc h3{font-size:22px;margin-top:16px;margin-bottom:26px}
+.toc .label{font-size:14px}
+.toc .cap{font-size:16px;white-space:nowrap}
+.id-font .spec{color:#A08B58;line-height:1.15}
+.id-slide .ff-pinyon{font-family:"Pinyon Script",cursive;font-size:52px}
+.id-slide .ff-gv{font-family:"Great Vibes",cursive;font-size:56px}
+.id-slide .ff-cg{font-family:"Cormorant Garamond",Georgia,serif;font-size:34px;color:#89857F}
+.id-slide .ff-ms{font-family:"Montserrat",Arial,sans-serif;font-size:24px;letter-spacing:10px;color:#89857F;padding:8px 0}
+.id-slide .sw{display:flex;align-items:center;gap:18px}
+.id-slide .sw-n{font-size:19px}
+.id-slide .sw-h{font-size:16px;letter-spacing:2px;color:#89857F}
+table.spec th{color:#FFFFFF;padding:14px 16px;font-size:16px;letter-spacing:2px;text-transform:uppercase}
+table.spec td{padding:8px 16px;font-size:18px;border-bottom:1px solid #E4DDD2}
+
+.pn::after{content:counter(page, decimal-leading-zero)}
+.bleed{position:absolute;right:0;top:0;width:900px;height:1080px;object-fit:cover}
+.col{width:700px;display:flex;flex-direction:column;gap:36px}
+.ph{background:var(--ph);object-fit:cover}
+.grid{display:grid;gap:32px}
+.cell{display:flex;flex-direction:column;gap:12px}
+.ivory{background:var(--ivory)}
+.dark{background:#1F1F1D;color:#FBFAF8}
+.keys{display:flex;gap:28px;flex-wrap:wrap}
+.key{font-size:16px;letter-spacing:3px;text-transform:uppercase;border:2px solid var(--greige);padding:10px 18px}
+table{font-size:21px;width:100%;color:var(--ink)}
+th{text-align:left;font-weight:300;color:#FBFAF8}
+.thead{background:#1F1F1D}
+.chapter{padding:128px;background:#1F1F1D;color:#FBFAF8}
+.chapter .ctext{position:absolute;left:128px;top:auto;bottom:112px;width:1100px;display:flex;flex-direction:column;gap:22px}
+.chapter .num{font-size:19px;font-weight:300;letter-spacing:8px;text-transform:uppercase;color:#FBFAF8}
+.chapter h2{font-size:104px;line-height:1;color:#FBFAF8}
+.chapter .sub{font-size:19px;letter-spacing:4px;text-transform:uppercase;color:#F2EDE6}
+.chapter .line{width:120px;border-top:2px solid #C9B27C}
+.full{position:absolute;left:0;top:0;width:1920px;height:1080px;object-fit:cover}
+.shade{position:absolute;left:0;top:640px;width:1920px;height:440px;background:linear-gradient(to top, rgba(31,31,29,0.82) 0%, rgba(31,31,29,0.45) 45%, rgba(31,31,29,0) 100%)}
+.overtext{position:absolute;left:128px;top:842px;width:1300px;display:flex;flex-direction:column;gap:12px;color:#FBFAF8}
+.overtext .eyebrow{color:#E6D3A3}
+.overtext h2{color:#FBFAF8}
+.overtext .cap{color:#EDE7DE}
+
+.label,.eyebrow,.key,.num,.sub,h3,th{white-space:nowrap}
+.cell .label{font-size:16px;letter-spacing:2.5px}
+
+/* inline sizes written on single slides, scaled to the new type scale */
+section [style*="font-size:160px"]{font-size:112px !important}
+section [style*="font-size:44px"]{font-size:34px !important}
+section [style*="font-size:40px"]{font-size:30px !important}
+section [style*="font-size:38px"]{font-size:28px !important}
+section [style*="font-size:30px"]{font-size:24px !important}
+section [style*="font-size:28px"]{font-size:22px !important}
+section [style*="font-size:26px"]{font-size:20px !important}
+section [style*="font-size:24px"]{font-size:18px !important}
+section [style*="font-size:20px"]{font-size:16px !important}
+
+/* graphic details */
+.head{position:relative}
+.head::before{content:"";display:block;width:64px;height:0;border-top:1px solid #B79A5B;margin-bottom:18px;transform-origin:left center}
+.foot::before{content:"";position:absolute;left:0;top:-22px;width:100%;height:0;border-top:1px solid #E4DDD2;transform-origin:left center}
+.foot.light::before{border-top-color:rgba(251,250,248,0.35)}
+.chapter .line{width:120px;border-top:1px solid #C9B27C;transform-origin:left center}
+.chapter .num::after{content:"";display:inline-block;width:40px;height:0;border-top:1px solid rgba(251,250,248,0.6);margin-left:18px;vertical-align:middle}
+
+/* motion, in the spirit of bloomingeventi.it: slow, soft, editorial.
+   Keyframes give only the start state and move with the separate translate/scale properties,
+   so they never override a position set by hand in the editor and nothing jumps at the end. */
+@keyframes bf-rise{from{opacity:0;translate:0 32px}}
+@keyframes bf-rise-soft{from{opacity:0;translate:0 40px;filter:blur(6px)}}
+@keyframes bf-fade{from{opacity:0}}
+@keyframes bf-draw{from{scale:0 1}}
+@keyframes bf-zoom{from{scale:1.12}}
+@keyframes bf-veil{from{opacity:0;clip-path:inset(0 0 100% 0)}to{opacity:1;clip-path:inset(0 0 0 0)}}
+@keyframes bf-side{from{opacity:0;clip-path:inset(0 0 0 100%)}to{opacity:1;clip-path:inset(0 0 0 0)}}
+@keyframes bf-logo{from{opacity:0;translate:0 -18px}}
+/* titles */
+.head::before{transform-origin:left center;animation:bf-draw 1100ms cubic-bezier(.65,0,.35,1) 100ms both}
+.head .eyebrow{animation:bf-rise 900ms cubic-bezier(.2,.7,.2,1) 200ms both}
+.head h2{animation:bf-rise-soft 1300ms cubic-bezier(.2,.7,.2,1) 350ms both}
+.head > p:not(.eyebrow){animation:bf-rise 1000ms cubic-bezier(.2,.7,.2,1) 650ms both}
+.foot{animation:bf-fade 900ms ease-out 900ms both}
+.foot::before{transform-origin:left center;animation:bf-draw 1400ms cubic-bezier(.65,0,.35,1) 600ms both}
+/* pictures */
+.bleed{animation:bf-side 1400ms cubic-bezier(.65,0,.35,1) 100ms both}
+.full,.chapter > img:first-child,.cover > img:first-child{animation:bf-zoom 7000ms cubic-bezier(.2,.7,.2,1) both}
+#cocktail > img:first-child,#cake > img:first-child,#dancefloor > img:first-child{animation:bf-side 1400ms cubic-bezier(.65,0,.35,1) 100ms both}
+.cell > img,section > img:not(.bleed):not(.full):not(:first-child),section > div img,#ceremony-plan img,#tablescape img,#identity img,#plans img,#plan-dinner img{animation:bf-veil 1400ms cubic-bezier(.65,0,.35,1) 450ms both}
+.cover > img:nth-child(3){animation:bf-logo 1400ms cubic-bezier(.2,.7,.2,1) 300ms both}
+#close img{animation:bf-rise-soft 1600ms cubic-bezier(.2,.7,.2,1) 300ms both}
+/* text blocks and columns */
+section > p:not(.eyebrow),section > ul,section > ol,section > table,section > div:not([class]),section > x-shape,.col > *:not(.head),.id-left > *,.list > li{animation:bf-rise 1000ms cubic-bezier(.2,.7,.2,1) 600ms both}
+section > div:not([class]) > *{animation:bf-rise 1000ms cubic-bezier(.2,.7,.2,1) 650ms both}
+section > div:not([class]) > img{animation:bf-veil 1400ms cubic-bezier(.65,0,.35,1) 450ms both}
+.col > *:nth-child(3),.id-left > *:nth-child(2),.list > li:nth-child(2),section > div:not([class]) > *:nth-child(2){animation-delay:750ms}
+.col > *:nth-child(4),.id-left > *:nth-child(3),.list > li:nth-child(3),section > div:not([class]) > *:nth-child(3){animation-delay:850ms}
+.col > *:nth-child(5),.id-left > *:nth-child(4),.list > li:nth-child(4),section > div:not([class]) > *:nth-child(4){animation-delay:950ms}
+.col > *:nth-child(6),.id-left > *:nth-child(5),.list > li:nth-child(5){animation-delay:1050ms}
+.id-left > *:nth-child(6),.list > li:nth-child(6){animation-delay:1150ms}
+.id-left > *:nth-child(7),.list > li:nth-child(7){animation-delay:1250ms}
+.id-left > *:nth-child(8),.list > li:nth-child(8){animation-delay:1350ms}
+/* grids: one item after the other */
+.grid > *{animation:bf-rise 1000ms cubic-bezier(.2,.7,.2,1) 500ms both}
+.grid > *:nth-child(2){animation-delay:580ms}
+.grid > *:nth-child(3){animation-delay:660ms}
+.grid > *:nth-child(4){animation-delay:740ms}
+.grid > *:nth-child(5){animation-delay:820ms}
+.grid > *:nth-child(6){animation-delay:900ms}
+.grid > *:nth-child(7){animation-delay:980ms}
+.grid > *:nth-child(8){animation-delay:1060ms}
+.grid > *:nth-child(9){animation-delay:1140ms}
+.grid > *:nth-child(10){animation-delay:1220ms}
+.grid > *:nth-child(11){animation-delay:1300ms}
+.grid > *:nth-child(12){animation-delay:1380ms}
+.grid > *:nth-child(n+13){animation-delay:1460ms}
+.toc{animation:bf-rise 1000ms cubic-bezier(.2,.7,.2,1) 500ms both}
+.toc:nth-child(2){animation-delay:620ms}
+.toc:nth-child(3){animation-delay:740ms}
+.toc:nth-child(4){animation-delay:860ms}
+.toc:nth-child(5){animation-delay:980ms}
+/* tables: row after row */
+table tr{animation:bf-rise 800ms cubic-bezier(.2,.7,.2,1) 450ms both}
+table tr:nth-child(2){animation-delay:520ms}
+table tr:nth-child(3){animation-delay:590ms}
+table tr:nth-child(4){animation-delay:660ms}
+table tr:nth-child(5){animation-delay:730ms}
+table tr:nth-child(6){animation-delay:800ms}
+table tr:nth-child(7){animation-delay:870ms}
+table tr:nth-child(8){animation-delay:940ms}
+table tr:nth-child(9){animation-delay:1010ms}
+table tr:nth-child(10){animation-delay:1080ms}
+table tr:nth-child(n+11){animation-delay:1150ms}
+/* chapter covers and full-bleed views */
+.chapter .ctext > *{animation:bf-rise-soft 1300ms cubic-bezier(.2,.7,.2,1) 500ms both}
+.chapter .ctext h2{animation-delay:700ms}
+.chapter .ctext .line{transform-origin:left center;animation:bf-draw 1200ms cubic-bezier(.65,0,.35,1) 1100ms both}
+.chapter .ctext .sub{animation-delay:1300ms}
+.overtext > *{animation:bf-rise-soft 1200ms cubic-bezier(.2,.7,.2,1) 600ms both}
+.overtext h2{animation-delay:800ms}
+.overtext .cap{animation-delay:1000ms}
+.shade{animation:bf-fade 1600ms ease-out both}
 .cover .center > *{animation:bf-rise-soft 1400ms cubic-bezier(.2,.7,.2,1) 700ms both}
 .cover .center > h1{animation-delay:900ms}
 .cover .center > div{transform-origin:center;animation:bf-draw 1200ms cubic-bezier(.65,0,.35,1) 1300ms both}
@@ -389,7 +550,7 @@ video::-webkit-media-controls,video::-webkit-media-controls-panel,video::-webkit
 <img src="a/5b20249defa0cb9332d635f7fb3712d6.webp" alt="Render of the front of Villa Miani at night, set for dinner" style="position:absolute;left:0;top:0;width:1920px;height:1080px;object-fit:cover">
 <div style="position:absolute;left:0;top:0;width:1920px;height:1080px;background:#1F1F1D;opacity:0.5"></div>
 <img src="a/9c770732041782301794193c37df18bc.png" alt="Blooming Eventi logo" style="position:absolute;width:400px;height:68px;object-fit:contain;top:952px;left:50%;transform:translateX(-50%)">
-<div class="center" style="position:absolute;left:260px;top:360px;width:1400px;display:flex;flex-direction:column;align-items:center;gap:28px;color:#FBFAF8">
+<div class="center" style="position:absolute;left:260px;width:1400px;display:flex;flex-direction:column;align-items:center;gap:28px;color:#FBFAF8;top:406px">
 <p style="font-size:26px;letter-spacing:10px;text-transform:uppercase;text-align:center;font-weight:400;translate:0 -43px">Design proposal</p>
 <h1 style="font-weight:300;text-align:center;color:#FBFAF8;font-family:Zodiak, Georgia, serif;font-style:normal;line-height:1.15;letter-spacing:0;text-transform:none;min-height:88px;box-sizing:border-box;flex:0 0 auto;font-size:85px;translate:0 -22px" data-fit="grow">Heja <i>&amp;</i> Boston</h1>
 <div style="width:120px;border-top:2px solid #C9B27C;translate:0 -12px"></div>
@@ -962,10 +1123,10 @@ video::-webkit-media-controls,video::-webkit-media-controls-panel,video::-webkit
 </section>
 
 <section id="close" style="padding:0;background:#1F1F1D">
-<video class="full" style="object-fit:cover" src="a/0da41075928431e4ae11be7f886339a8.mp4" poster="a/bc713ddb6810f1f75c75879f0c140655.jpg" aria-label="Aerial film of the dinner in the courtyard of Villa Miani at night" muted playsinline webkit-playsinline disablepictureinpicture disableremoteplayback preload="auto"></video>
-<img class="full vposter" src="a/bc713ddb6810f1f75c75879f0c140655.jpg" alt="" aria-hidden="true">
-<div class="close-veil" style="position:absolute;left:0;top:0;width:1920px;height:1080px;background:rgba(31,31,29,0.1)"></div>
-<img class="close-white" src="a/9c770732041782301794193c37df18bc.png" alt="Blooming Eventi logo" style="position:absolute;left:485px;top:454px;width:939px;height:161px;object-fit:fill">
+<video class="full" style="object-fit:cover" src="a/51f99342887f7403a7493e76eb22107d.mp4" poster="a/c577f307d043ec581ef7cb70192cae04.jpg" aria-label="Aerial film of the dinner in the courtyard of Villa Miani at night" muted playsinline webkit-playsinline disablepictureinpicture disableremoteplayback preload="auto"></video>
+<img class="full vposter" src="a/c577f307d043ec581ef7cb70192cae04.jpg" alt="" aria-hidden="true">
+<div class="close-veil" style="position:absolute;left:0;top:0;width:1920px;height:1080px;background:rgba(31,31,29,0.35)"></div>
+<img class="close-white" src="a/b4ed51bc1674ed82a7871ae9d0f0883f.png" alt="Blooming Eventi logo" style="position:absolute;left:510px;top:465px;width:900px;height:150px;object-fit:contain">
 <div class="close-ivory" style="position:absolute;left:0;top:0;width:1920px;height:1080px;background:#F7F3EE;box-sizing:border-box">
 <img src="a/f378093dcdd1ce8c1fda121d9bd99e21.png" alt="Blooming Eventi logo" style="position:absolute;left:510px;top:465px;width:900px;height:150px;object-fit:contain">
 </div>
