@@ -1,0 +1,1000 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Heja &amp; Boston · Design Proposal · Blooming Eventi</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Great+Vibes&amp;display=swap"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Pinyon+Script&amp;display=swap"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400&amp;display=swap"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300&amp;display=swap">
+<style>
+@font-face{font-family:'Zodiak';src:url(a/afb3f047d132514e554df3a40dcc37c9.woff2) format('woff2');font-weight:300;font-style:normal;font-display:block}
+@font-face{font-family:'Zodiak';src:url(a/82419734c5a515a0047a90758b3a7db0.woff2) format('woff2');font-weight:300;font-style:italic;font-display:block}
+@font-face{font-family:'Zodiak';src:url(a/742fb5bf82c1290df0e0cd58199e030c.woff2) format('woff2');font-weight:400;font-style:normal;font-display:block}
+@font-face{font-family:'Zodiak';src:url(a/da9f7563364aeaf01919900cb6e74ab1.woff2) format('woff2');font-weight:400;font-style:italic;font-display:block}
+@font-face{font-family:'Switzer';src:url(a/6f935f89fbcca2b38b952da669af26fb.woff2) format('woff2');font-weight:300;font-style:normal;font-display:block}
+@font-face{font-family:'Switzer';src:url(a/609d7a165f58f744e98edb04a298811b.woff2) format('woff2');font-weight:300;font-style:italic;font-display:block}
+@font-face{font-family:'Switzer';src:url(a/0c7f2a4e61dc3434ca7e22ee02c61c98.woff2) format('woff2');font-weight:400;font-style:normal;font-display:block}
+@font-face{font-family:'Switzer';src:url(a/ec3e2a36ba63d902b85f31952d5854d9.woff2) format('woff2');font-weight:400;font-style:italic;font-display:block}
+@font-face{font-family:'Switzer';src:url(a/55f9b714ca10dc5d53bc7ed606b566af.woff2) format('woff2');font-weight:500;font-style:normal;font-display:block}
+
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%;background:#1F1F1D;overflow:hidden}
+ul,ol{list-style-position:inside}
+img,video{display:block}
+x-shape{display:block}
+x-shape[kind="ellipse"]{border-radius:50%}
+#stage{position:absolute;left:50%;top:50%;width:1920px;height:1080px;transform-origin:center center}
+#stage>section{position:absolute;inset:0;width:1920px;height:1080px;overflow:hidden;display:none !important}
+#stage>section.on{display:flex !important}
+#stage>section.on.fadein{animation:pg-fade 700ms ease both}
+@keyframes pg-fade{from{opacity:0}to{opacity:1}}
+/* deck styles */
+:root{--ink:#1F1F1D;--ink2:#5F5A56;--ivory:#FFFFFF;--white:#FFFFFF;--greige:#D8D1C8;--taupe:#B7A89A;--grey:#9A9490;--gold:#8A6A22;--ph:#ECE6DE}
+body{font-family:"Switzer",Arial,sans-serif;font-weight:300;line-height:1.6;color:var(--ink)}
+section{padding:104px 128px 160px;background:var(--white);color:var(--ink);display:flex;flex-direction:column;gap:40px;counter-increment:page}
+section,section *{font-weight:300 !important}
+[style*="Cormorant"]{font-family:"Zodiak",Georgia,serif !important}
+[style*="Montserrat"]{font-family:"Switzer",Arial,sans-serif !important}
+h1,h2,h3{font-family:"Zodiak",Georgia,serif}
+section[style*="background:#F"]:not(#lighting),section[style*="background: #F"]:not(#lighting){background:#FFFFFF !important}
+.head{display:flex;flex-direction:column;gap:10px}
+.eyebrow{font-size:17px;font-weight:300;letter-spacing:6px;text-transform:uppercase;color:var(--gold)}
+h2{font-family:"Zodiak",Georgia,serif;font-weight:300;font-size:52px;line-height:1.15;letter-spacing:0px;color:var(--ink)}
+h3{font-family:"Zodiak",Georgia,serif;font-weight:300;font-size:28px;line-height:1.15;color:var(--ink)}
+p{font-size:23px;line-height:1.65}
+.lead{font-size:26px;line-height:1.65}
+.label{font-size:18px;font-weight:300;letter-spacing:3px;text-transform:uppercase;line-height:1.4}
+.cap{font-size:19px;color:var(--ink2);line-height:1.55}
+.tbd{color:var(--gold);white-space:nowrap}
+.list{font-size:23px;line-height:1.65;padding-left:30px;display:flex;flex-direction:column;gap:10px}
+.rule{border:none;border-top:2px solid var(--greige);width:100%}
+.foot{position:absolute;left:128px;bottom:64px;width:1664px;display:flex;justify-content:space-between;font-size:16px;letter-spacing:4px;text-transform:uppercase;color:var(--ink2)}
+.foot p{font-size:16px}
+.foot.half{width:700px}
+.foot.light{color:#E9E3DA}
+.pn::after{content:counter(page, decimal-leading-zero)}
+.bleed{position:absolute;right:0;top:0;width:900px;height:1080px;object-fit:cover}
+.col{width:700px;display:flex;flex-direction:column;gap:36px}
+.ph{background:var(--ph);object-fit:cover}
+.grid{display:grid;gap:32px}
+.cell{display:flex;flex-direction:column;gap:12px}
+.ivory{background:var(--ivory)}
+.dark{background:#1F1F1D;color:#FBFAF8}
+.keys{display:flex;gap:28px;flex-wrap:wrap}
+.key{font-size:16px;letter-spacing:3px;text-transform:uppercase;border:2px solid var(--greige);padding:10px 18px}
+table{font-size:21px;width:100%;color:var(--ink)}
+th{text-align:left;font-weight:300;color:#FBFAF8}
+.thead{background:#1F1F1D}
+.chapter{padding:128px;background:#1F1F1D;color:#FBFAF8}
+.chapter .ctext{position:absolute;left:128px;top:auto;bottom:112px;width:1100px;display:flex;flex-direction:column;gap:22px}
+.chapter .num{font-size:19px;font-weight:300;letter-spacing:8px;text-transform:uppercase;color:#FBFAF8}
+.chapter h2{font-size:104px;line-height:1;color:#FBFAF8}
+.chapter .sub{font-size:19px;letter-spacing:4px;text-transform:uppercase;color:#F2EDE6}
+.chapter .line{width:120px;border-top:2px solid #C9B27C}
+.full{position:absolute;left:0;top:0;width:1920px;height:1080px;object-fit:cover}
+.shade{position:absolute;left:0;top:640px;width:1920px;height:440px;background:linear-gradient(to top, rgba(31,31,29,0.82) 0%, rgba(31,31,29,0.45) 45%, rgba(31,31,29,0) 100%)}
+.overtext{position:absolute;left:128px;top:842px;width:1300px;display:flex;flex-direction:column;gap:12px;color:#FBFAF8}
+.overtext .eyebrow{color:#E6D3A3}
+.overtext h2{color:#FBFAF8}
+.overtext .cap{color:#EDE7DE}
+
+.label,.eyebrow,.key,.num,.sub,h3,th{white-space:nowrap}
+.cell .label{font-size:16px;letter-spacing:2.5px}
+
+/* inline sizes written on single slides, scaled to the new type scale */
+section [style*="font-size:160px"]{font-size:112px !important}
+section [style*="font-size:44px"]{font-size:34px !important}
+section [style*="font-size:40px"]{font-size:30px !important}
+section [style*="font-size:38px"]{font-size:28px !important}
+section [style*="font-size:30px"]{font-size:24px !important}
+section [style*="font-size:28px"]{font-size:22px !important}
+section [style*="font-size:26px"]{font-size:20px !important}
+section [style*="font-size:24px"]{font-size:18px !important}
+section [style*="font-size:20px"]{font-size:16px !important}
+
+/* graphic details */
+.head{position:relative}
+.head::before{content:"";display:block;width:64px;height:0;border-top:1px solid #B79A5B;margin-bottom:18px;transform-origin:left center}
+.foot::before{content:"";position:absolute;left:0;top:-22px;width:100%;height:0;border-top:1px solid #E4DDD2;transform-origin:left center}
+.foot.light::before{border-top-color:rgba(251,250,248,0.35)}
+.chapter .line{width:120px;border-top:1px solid #C9B27C;transform-origin:left center}
+.chapter .num::after{content:"";display:inline-block;width:40px;height:0;border-top:1px solid rgba(251,250,248,0.6);margin-left:18px;vertical-align:middle}
+
+/* motion, in the spirit of bloomingeventi.it: slow, soft, editorial.
+   Keyframes give only the start state and move with the separate translate/scale properties,
+   so they never override a position set by hand in the editor and nothing jumps at the end. */
+@keyframes bf-rise{from{opacity:0;translate:0 32px}}
+@keyframes bf-rise-soft{from{opacity:0;translate:0 40px;filter:blur(6px)}}
+@keyframes bf-fade{from{opacity:0}}
+@keyframes bf-draw{from{scale:0 1}}
+@keyframes bf-zoom{from{scale:1.12}}
+@keyframes bf-veil{from{opacity:0;clip-path:inset(0 0 100% 0)}to{opacity:1;clip-path:inset(0 0 0 0)}}
+@keyframes bf-side{from{opacity:0;clip-path:inset(0 0 0 100%)}to{opacity:1;clip-path:inset(0 0 0 0)}}
+@keyframes bf-logo{from{opacity:0;translate:0 -18px}}
+/* titles */
+.head::before{transform-origin:left center;animation:bf-draw 1100ms cubic-bezier(.65,0,.35,1) 100ms both}
+.head .eyebrow{animation:bf-rise 900ms cubic-bezier(.2,.7,.2,1) 200ms both}
+.head h2{animation:bf-rise-soft 1300ms cubic-bezier(.2,.7,.2,1) 350ms both}
+.head > p:not(.eyebrow){animation:bf-rise 1000ms cubic-bezier(.2,.7,.2,1) 650ms both}
+.foot{animation:bf-fade 900ms ease-out 900ms both}
+.foot::before{transform-origin:left center;animation:bf-draw 1400ms cubic-bezier(.65,0,.35,1) 600ms both}
+/* pictures */
+.bleed{animation:bf-side 1400ms cubic-bezier(.65,0,.35,1) 100ms both}
+.full,.chapter > img:first-child,.cover > img:first-child{animation:bf-zoom 7000ms cubic-bezier(.2,.7,.2,1) both}
+#cocktail > img:first-child,#cake > img:first-child,#dancefloor > img:first-child{animation:bf-side 1400ms cubic-bezier(.65,0,.35,1) 100ms both}
+.cell > img,section > img:not(.bleed):not(.full):not(:first-child),section > div img,#ceremony-plan img,#tablescape img,#identity img,#plans img,#plan-dinner img{animation:bf-veil 1400ms cubic-bezier(.65,0,.35,1) 450ms both}
+.cover > img:nth-child(3){animation:bf-logo 1400ms cubic-bezier(.2,.7,.2,1) 300ms both}
+#close img{animation:bf-rise-soft 1600ms cubic-bezier(.2,.7,.2,1) 300ms both}
+/* text blocks and columns */
+section > p:not(.eyebrow),section > ul,section > ol,section > table,section > div:not([class]),section > x-shape,.col > *:not(.head),.id-left > *,.list > li{animation:bf-rise 1000ms cubic-bezier(.2,.7,.2,1) 600ms both}
+section > div:not([class]) > *{animation:bf-rise 1000ms cubic-bezier(.2,.7,.2,1) 650ms both}
+section > div:not([class]) > img{animation:bf-veil 1400ms cubic-bezier(.65,0,.35,1) 450ms both}
+.col > *:nth-child(3),.id-left > *:nth-child(2),.list > li:nth-child(2),section > div:not([class]) > *:nth-child(2){animation-delay:750ms}
+.col > *:nth-child(4),.id-left > *:nth-child(3),.list > li:nth-child(3),section > div:not([class]) > *:nth-child(3){animation-delay:850ms}
+.col > *:nth-child(5),.id-left > *:nth-child(4),.list > li:nth-child(4),section > div:not([class]) > *:nth-child(4){animation-delay:950ms}
+.col > *:nth-child(6),.id-left > *:nth-child(5),.list > li:nth-child(5){animation-delay:1050ms}
+.id-left > *:nth-child(6),.list > li:nth-child(6){animation-delay:1150ms}
+.id-left > *:nth-child(7),.list > li:nth-child(7){animation-delay:1250ms}
+.id-left > *:nth-child(8),.list > li:nth-child(8){animation-delay:1350ms}
+/* grids: one item after the other */
+.grid > *{animation:bf-rise 1000ms cubic-bezier(.2,.7,.2,1) 500ms both}
+.grid > *:nth-child(2){animation-delay:580ms}
+.grid > *:nth-child(3){animation-delay:660ms}
+.grid > *:nth-child(4){animation-delay:740ms}
+.grid > *:nth-child(5){animation-delay:820ms}
+.grid > *:nth-child(6){animation-delay:900ms}
+.grid > *:nth-child(7){animation-delay:980ms}
+.grid > *:nth-child(8){animation-delay:1060ms}
+.grid > *:nth-child(9){animation-delay:1140ms}
+.grid > *:nth-child(10){animation-delay:1220ms}
+.grid > *:nth-child(11){animation-delay:1300ms}
+.grid > *:nth-child(12){animation-delay:1380ms}
+.grid > *:nth-child(n+13){animation-delay:1460ms}
+.toc{animation:bf-rise 1000ms cubic-bezier(.2,.7,.2,1) 500ms both}
+.toc:nth-child(2){animation-delay:620ms}
+.toc:nth-child(3){animation-delay:740ms}
+.toc:nth-child(4){animation-delay:860ms}
+.toc:nth-child(5){animation-delay:980ms}
+/* tables: row after row */
+table tr{animation:bf-rise 800ms cubic-bezier(.2,.7,.2,1) 450ms both}
+table tr:nth-child(2){animation-delay:520ms}
+table tr:nth-child(3){animation-delay:590ms}
+table tr:nth-child(4){animation-delay:660ms}
+table tr:nth-child(5){animation-delay:730ms}
+table tr:nth-child(6){animation-delay:800ms}
+table tr:nth-child(7){animation-delay:870ms}
+table tr:nth-child(8){animation-delay:940ms}
+table tr:nth-child(9){animation-delay:1010ms}
+table tr:nth-child(10){animation-delay:1080ms}
+table tr:nth-child(n+11){animation-delay:1150ms}
+/* chapter covers and full-bleed views */
+.chapter .ctext > *{animation:bf-rise-soft 1300ms cubic-bezier(.2,.7,.2,1) 500ms both}
+.chapter .ctext h2{animation-delay:700ms}
+.chapter .ctext .line{transform-origin:left center;animation:bf-draw 1200ms cubic-bezier(.65,0,.35,1) 1100ms both}
+.chapter .ctext .sub{animation-delay:1300ms}
+.overtext > *{animation:bf-rise-soft 1200ms cubic-bezier(.2,.7,.2,1) 600ms both}
+.overtext h2{animation-delay:800ms}
+.overtext .cap{animation-delay:1000ms}
+.shade{animation:bf-fade 1600ms ease-out both}
+.chapter > div:not([class]),.cover > div:not([class]){animation:bf-fade 1400ms ease-out both !important}
+@keyframes bf-out{to{opacity:0}}
+#close .close-white{animation:bf-fade 1600ms ease-out 900ms both,bf-out 1400ms ease-in-out 4900ms forwards !important}
+#close .close-ivory{animation:bf-fade 1600ms ease-in-out 4900ms both !important}
+#close .close-ivory img{animation:none !important}
+#close .close-veil{animation:bf-fade 1200ms ease-out both !important}
+.cover .center > *{animation:bf-rise-soft 1400ms cubic-bezier(.2,.7,.2,1) 700ms both}
+.cover .center > h1{animation-delay:900ms}
+.cover .center > div{transform-origin:center;animation:bf-draw 1200ms cubic-bezier(.65,0,.35,1) 1300ms both}
+.cover .center > p:last-child{animation-delay:1400ms}
+x-shape[kind="line"]{transform-origin:left center;animation:bf-draw 1200ms cubic-bezier(.65,0,.35,1) 500ms both}
+/* something moved by hand with translate: fade only, so it stays exactly where it was put */
+section [style*="translate:"]{animation-name:bf-fade !important}
+.eyebrow{color:var(--ink)}
+.eyebrow .enum{color:var(--gold)}
+#lighting .eyebrow,.dark .eyebrow,.overtext .eyebrow{color:#FBFAF8}
+#lighting .eyebrow .enum,.dark .eyebrow .enum,.overtext .eyebrow .enum{color:#D9C08A}
+#palette .label{white-space:normal;letter-spacing:2px}
+#palette .grid{width:1664px}
+table.spec{border-collapse:collapse}
+table.spec .thead{background:#D8D1C8}
+.id-font{display:flex;flex-direction:column;gap:2px}
+.toc{display:flex;flex-direction:column;gap:6px;border-top:1px solid #D8D1C8;padding-top:14px}
+.toc h3{font-size:22px;margin-top:16px;margin-bottom:26px}
+.toc .label{font-size:14px}
+.toc .cap{font-size:16px;white-space:nowrap}
+.id-font .spec{color:#A08B58;line-height:1.15}
+.id-slide .ff-pinyon{font-family:"Pinyon Script",cursive;font-size:52px}
+.id-slide .ff-gv{font-family:"Great Vibes",cursive;font-size:56px}
+.id-slide .ff-cg{font-family:"Cormorant Garamond",Georgia,serif;font-size:34px;color:#89857F}
+.id-slide .ff-ms{font-family:"Montserrat",Arial,sans-serif;font-size:24px;letter-spacing:10px;color:#89857F;padding:8px 0}
+.id-slide .sw{display:flex;align-items:center;gap:18px}
+.id-slide .sw-n{font-size:19px}
+.id-slide .sw-h{font-size:16px;letter-spacing:2px;color:#89857F}
+table.spec th{color:#FFFFFF;padding:14px 16px;font-size:16px;letter-spacing:2px;text-transform:uppercase}
+table.spec td{padding:8px 16px;font-size:18px;border-bottom:1px solid #E4DDD2}
+
+.pn::after{content:counter(page, decimal-leading-zero)}
+.bleed{position:absolute;right:0;top:0;width:900px;height:1080px;object-fit:cover}
+.col{width:700px;display:flex;flex-direction:column;gap:36px}
+.ph{background:var(--ph);object-fit:cover}
+.grid{display:grid;gap:32px}
+.cell{display:flex;flex-direction:column;gap:12px}
+.ivory{background:var(--ivory)}
+.dark{background:#1F1F1D;color:#FBFAF8}
+.keys{display:flex;gap:28px;flex-wrap:wrap}
+.key{font-size:16px;letter-spacing:3px;text-transform:uppercase;border:2px solid var(--greige);padding:10px 18px}
+table{font-size:21px;width:100%;color:var(--ink)}
+th{text-align:left;font-weight:300;color:#FBFAF8}
+.thead{background:#1F1F1D}
+.chapter{padding:128px;background:#1F1F1D;color:#FBFAF8}
+.chapter .ctext{position:absolute;left:128px;top:auto;bottom:112px;width:1100px;display:flex;flex-direction:column;gap:22px}
+.chapter .num{font-size:19px;font-weight:300;letter-spacing:8px;text-transform:uppercase;color:#FBFAF8}
+.chapter h2{font-size:104px;line-height:1;color:#FBFAF8}
+.chapter .sub{font-size:19px;letter-spacing:4px;text-transform:uppercase;color:#F2EDE6}
+.chapter .line{width:120px;border-top:2px solid #C9B27C}
+.full{position:absolute;left:0;top:0;width:1920px;height:1080px;object-fit:cover}
+.shade{position:absolute;left:0;top:640px;width:1920px;height:440px;background:linear-gradient(to top, rgba(31,31,29,0.82) 0%, rgba(31,31,29,0.45) 45%, rgba(31,31,29,0) 100%)}
+.overtext{position:absolute;left:128px;top:842px;width:1300px;display:flex;flex-direction:column;gap:12px;color:#FBFAF8}
+.overtext .eyebrow{color:#E6D3A3}
+.overtext h2{color:#FBFAF8}
+.overtext .cap{color:#EDE7DE}
+
+.label,.eyebrow,.key,.num,.sub,h3,th{white-space:nowrap}
+.cell .label{font-size:16px;letter-spacing:2.5px}
+
+/* inline sizes written on single slides, scaled to the new type scale */
+section [style*="font-size:160px"]{font-size:112px !important}
+section [style*="font-size:44px"]{font-size:34px !important}
+section [style*="font-size:40px"]{font-size:30px !important}
+section [style*="font-size:38px"]{font-size:28px !important}
+section [style*="font-size:30px"]{font-size:24px !important}
+section [style*="font-size:28px"]{font-size:22px !important}
+section [style*="font-size:26px"]{font-size:20px !important}
+section [style*="font-size:24px"]{font-size:18px !important}
+section [style*="font-size:20px"]{font-size:16px !important}
+
+/* graphic details */
+.head{position:relative}
+.head::before{content:"";display:block;width:64px;height:0;border-top:1px solid #B79A5B;margin-bottom:18px;transform-origin:left center}
+.foot::before{content:"";position:absolute;left:0;top:-22px;width:100%;height:0;border-top:1px solid #E4DDD2;transform-origin:left center}
+.foot.light::before{border-top-color:rgba(251,250,248,0.35)}
+.chapter .line{width:120px;border-top:1px solid #C9B27C;transform-origin:left center}
+.chapter .num::after{content:"";display:inline-block;width:40px;height:0;border-top:1px solid rgba(251,250,248,0.6);margin-left:18px;vertical-align:middle}
+
+/* motion, in the spirit of bloomingeventi.it: slow, soft, editorial.
+   Keyframes give only the start state and move with the separate translate/scale properties,
+   so they never override a position set by hand in the editor and nothing jumps at the end. */
+@keyframes bf-rise{from{opacity:0;translate:0 32px}}
+@keyframes bf-rise-soft{from{opacity:0;translate:0 40px;filter:blur(6px)}}
+@keyframes bf-fade{from{opacity:0}}
+@keyframes bf-draw{from{scale:0 1}}
+@keyframes bf-zoom{from{scale:1.12}}
+@keyframes bf-veil{from{opacity:0;clip-path:inset(0 0 100% 0)}to{opacity:1;clip-path:inset(0 0 0 0)}}
+@keyframes bf-side{from{opacity:0;clip-path:inset(0 0 0 100%)}to{opacity:1;clip-path:inset(0 0 0 0)}}
+@keyframes bf-logo{from{opacity:0;translate:0 -18px}}
+/* titles */
+.head::before{transform-origin:left center;animation:bf-draw 1100ms cubic-bezier(.65,0,.35,1) 100ms both}
+.head .eyebrow{animation:bf-rise 900ms cubic-bezier(.2,.7,.2,1) 200ms both}
+.head h2{animation:bf-rise-soft 1300ms cubic-bezier(.2,.7,.2,1) 350ms both}
+.head > p:not(.eyebrow){animation:bf-rise 1000ms cubic-bezier(.2,.7,.2,1) 650ms both}
+.foot{animation:bf-fade 900ms ease-out 900ms both}
+.foot::before{transform-origin:left center;animation:bf-draw 1400ms cubic-bezier(.65,0,.35,1) 600ms both}
+/* pictures */
+.bleed{animation:bf-side 1400ms cubic-bezier(.65,0,.35,1) 100ms both}
+.full,.chapter > img:first-child,.cover > img:first-child{animation:bf-zoom 7000ms cubic-bezier(.2,.7,.2,1) both}
+#cocktail > img:first-child,#cake > img:first-child,#dancefloor > img:first-child{animation:bf-side 1400ms cubic-bezier(.65,0,.35,1) 100ms both}
+.cell > img,section > img:not(.bleed):not(.full):not(:first-child),section > div img,#ceremony-plan img,#tablescape img,#identity img,#plans img,#plan-dinner img{animation:bf-veil 1400ms cubic-bezier(.65,0,.35,1) 450ms both}
+.cover > img:nth-child(3){animation:bf-logo 1400ms cubic-bezier(.2,.7,.2,1) 300ms both}
+#close img{animation:bf-rise-soft 1600ms cubic-bezier(.2,.7,.2,1) 300ms both}
+/* text blocks and columns */
+section > p:not(.eyebrow),section > ul,section > ol,section > table,section > div:not([class]),section > x-shape,.col > *:not(.head),.id-left > *,.list > li{animation:bf-rise 1000ms cubic-bezier(.2,.7,.2,1) 600ms both}
+section > div:not([class]) > *{animation:bf-rise 1000ms cubic-bezier(.2,.7,.2,1) 650ms both}
+section > div:not([class]) > img{animation:bf-veil 1400ms cubic-bezier(.65,0,.35,1) 450ms both}
+.col > *:nth-child(3),.id-left > *:nth-child(2),.list > li:nth-child(2),section > div:not([class]) > *:nth-child(2){animation-delay:750ms}
+.col > *:nth-child(4),.id-left > *:nth-child(3),.list > li:nth-child(3),section > div:not([class]) > *:nth-child(3){animation-delay:850ms}
+.col > *:nth-child(5),.id-left > *:nth-child(4),.list > li:nth-child(4),section > div:not([class]) > *:nth-child(4){animation-delay:950ms}
+.col > *:nth-child(6),.id-left > *:nth-child(5),.list > li:nth-child(5){animation-delay:1050ms}
+.id-left > *:nth-child(6),.list > li:nth-child(6){animation-delay:1150ms}
+.id-left > *:nth-child(7),.list > li:nth-child(7){animation-delay:1250ms}
+.id-left > *:nth-child(8),.list > li:nth-child(8){animation-delay:1350ms}
+/* grids: one item after the other */
+.grid > *{animation:bf-rise 1000ms cubic-bezier(.2,.7,.2,1) 500ms both}
+.grid > *:nth-child(2){animation-delay:580ms}
+.grid > *:nth-child(3){animation-delay:660ms}
+.grid > *:nth-child(4){animation-delay:740ms}
+.grid > *:nth-child(5){animation-delay:820ms}
+.grid > *:nth-child(6){animation-delay:900ms}
+.grid > *:nth-child(7){animation-delay:980ms}
+.grid > *:nth-child(8){animation-delay:1060ms}
+.grid > *:nth-child(9){animation-delay:1140ms}
+.grid > *:nth-child(10){animation-delay:1220ms}
+.grid > *:nth-child(11){animation-delay:1300ms}
+.grid > *:nth-child(12){animation-delay:1380ms}
+.grid > *:nth-child(n+13){animation-delay:1460ms}
+.toc{animation:bf-rise 1000ms cubic-bezier(.2,.7,.2,1) 500ms both}
+.toc:nth-child(2){animation-delay:620ms}
+.toc:nth-child(3){animation-delay:740ms}
+.toc:nth-child(4){animation-delay:860ms}
+.toc:nth-child(5){animation-delay:980ms}
+/* tables: row after row */
+table tr{animation:bf-rise 800ms cubic-bezier(.2,.7,.2,1) 450ms both}
+table tr:nth-child(2){animation-delay:520ms}
+table tr:nth-child(3){animation-delay:590ms}
+table tr:nth-child(4){animation-delay:660ms}
+table tr:nth-child(5){animation-delay:730ms}
+table tr:nth-child(6){animation-delay:800ms}
+table tr:nth-child(7){animation-delay:870ms}
+table tr:nth-child(8){animation-delay:940ms}
+table tr:nth-child(9){animation-delay:1010ms}
+table tr:nth-child(10){animation-delay:1080ms}
+table tr:nth-child(n+11){animation-delay:1150ms}
+/* chapter covers and full-bleed views */
+.chapter .ctext > *{animation:bf-rise-soft 1300ms cubic-bezier(.2,.7,.2,1) 500ms both}
+.chapter .ctext h2{animation-delay:700ms}
+.chapter .ctext .line{transform-origin:left center;animation:bf-draw 1200ms cubic-bezier(.65,0,.35,1) 1100ms both}
+.chapter .ctext .sub{animation-delay:1300ms}
+.overtext > *{animation:bf-rise-soft 1200ms cubic-bezier(.2,.7,.2,1) 600ms both}
+.overtext h2{animation-delay:800ms}
+.overtext .cap{animation-delay:1000ms}
+.shade{animation:bf-fade 1600ms ease-out both}
+.cover .center > *{animation:bf-rise-soft 1400ms cubic-bezier(.2,.7,.2,1) 700ms both}
+.cover .center > h1{animation-delay:900ms}
+.cover .center > div{transform-origin:center;animation:bf-draw 1200ms cubic-bezier(.65,0,.35,1) 1300ms both}
+.cover .center > p:last-child{animation-delay:1400ms}
+x-shape[kind="line"]{transform-origin:left center;animation:bf-draw 1200ms cubic-bezier(.65,0,.35,1) 500ms both}
+/* something moved by hand with translate: fade only, so it stays exactly where it was put */
+section [style*="translate:"]{animation-name:bf-fade !important}
+.eyebrow{color:var(--ink)}
+.eyebrow .enum{color:var(--gold)}
+#lighting .eyebrow,.dark .eyebrow,.overtext .eyebrow{color:#FBFAF8}
+#lighting .eyebrow .enum,.dark .eyebrow .enum,.overtext .eyebrow .enum{color:#D9C08A}
+#palette .label{white-space:normal;letter-spacing:2px}
+#palette .grid{width:1664px}
+table.spec{border-collapse:collapse}
+table.spec .thead{background:#D8D1C8}
+.id-font{display:flex;flex-direction:column;gap:2px}
+.toc{display:flex;flex-direction:column;gap:6px;border-top:1px solid #D8D1C8;padding-top:14px}
+.toc h3{font-size:22px;margin-top:16px;margin-bottom:26px}
+.toc .label{font-size:14px}
+.toc .cap{font-size:16px;white-space:nowrap}
+.id-font .spec{color:#A08B58;line-height:1.15}
+.id-slide .ff-pinyon{font-family:"Pinyon Script",cursive;font-size:52px}
+.id-slide .ff-gv{font-family:"Great Vibes",cursive;font-size:56px}
+.id-slide .ff-cg{font-family:"Cormorant Garamond",Georgia,serif;font-size:34px;color:#89857F}
+.id-slide .ff-ms{font-family:"Montserrat",Arial,sans-serif;font-size:24px;letter-spacing:10px;color:#89857F;padding:8px 0}
+.id-slide .sw{display:flex;align-items:center;gap:18px}
+.id-slide .sw-n{font-size:19px}
+.id-slide .sw-h{font-size:16px;letter-spacing:2px;color:#89857F}
+table.spec th{color:#FFFFFF;padding:14px 16px;font-size:16px;letter-spacing:2px;text-transform:uppercase}
+table.spec td{padding:8px 16px;font-size:18px;border-bottom:1px solid #E4DDD2}
+
+.pn::after{content:attr(data-n) !important}
+/* controls */
+#ui{position:fixed;left:0;right:0;bottom:0;height:56px;display:flex;align-items:center;justify-content:center;gap:18px;opacity:0;transition:opacity .4s;font:300 13px/1 Switzer,Arial,sans-serif;letter-spacing:3px;color:#FBFAF8;z-index:10}
+body:hover #ui,#ui.show{opacity:.85}
+#ui button{background:rgba(31,31,29,.55);border:1px solid rgba(251,250,248,.35);color:#FBFAF8;width:38px;height:38px;border-radius:50%;cursor:pointer;font-size:16px}
+#bar{position:fixed;left:0;top:0;height:2px;background:#B79A5B;z-index:10;transition:width .5s}
+@media (prefers-reduced-motion:reduce){#stage *{animation-duration:1ms !important}}
+.chapter > div:not([class]),.cover > div:not([class]){animation:bf-fade 1400ms ease-out both !important}
+@keyframes bf-out{to{opacity:0}}
+#close .close-white{animation:bf-fade 1600ms ease-out 900ms both,bf-out 1400ms ease-in-out 4900ms forwards !important}
+#close .close-ivory{animation:bf-fade 1600ms ease-in-out 4900ms both !important}
+#close .close-ivory img{animation:none !important}
+#close .close-veil{animation:bf-fade 1200ms ease-out both !important}
+video::-webkit-media-controls,video::-webkit-media-controls-panel,video::-webkit-media-controls-overlay-play-button,video::-webkit-media-controls-start-playback-button{display:none !important;-webkit-appearance:none !important;opacity:0 !important}
+.vposter{position:absolute;left:0;top:0;width:1920px;height:1080px;object-fit:cover;pointer-events:none;transition:opacity .15s linear}
+.vposter.gone{opacity:0}
+</style></head>
+<body>
+<div id="bar"></div>
+<div id="stage">
+<section id="cover" data-transition="fade" class="cover" style="padding:128px;background:#1F1F1D;justify-content:center;align-items:center">
+<img src="a/5b20249defa0cb9332d635f7fb3712d6.webp" alt="Render of the front of Villa Miani at night, set for dinner" style="position:absolute;left:0;top:0;width:1920px;height:1080px;object-fit:cover">
+<div style="position:absolute;left:0;top:0;width:1920px;height:1080px;background:#1F1F1D;opacity:0.5"></div>
+<img src="a/9c770732041782301794193c37df18bc.png" alt="Blooming Eventi logo" style="position:absolute;width:400px;height:68px;object-fit:contain;top:952px;left:50%;transform:translateX(-50%)">
+<div class="center" style="position:absolute;left:260px;top:360px;width:1400px;display:flex;flex-direction:column;align-items:center;gap:28px;color:#FBFAF8">
+<p style="font-size:26px;letter-spacing:10px;text-transform:uppercase;text-align:center;font-weight:400;translate:0 -43px">Design proposal</p>
+<h1 style="font-weight:300;text-align:center;color:#FBFAF8;font-family:Zodiak, Georgia, serif;font-style:normal;line-height:1.15;letter-spacing:0;text-transform:none;min-height:88px;box-sizing:border-box;flex:0 0 auto;font-size:85px;translate:0 -22px" data-fit="grow">Heja <i>&amp;</i> Boston</h1>
+<div style="width:120px;border-top:2px solid #C9B27C;translate:0 -12px"></div>
+<p style="font-size:26px;letter-spacing:8px;text-transform:uppercase;text-align:center">Villa Miani · Rome · August 24th 2025</p>
+</div>
+</section>
+
+<section id="contents" data-transition="fade" class="ivory" style="flex-direction:row;gap:120px;background:#ffffff">
+<div class="head" style="width:520px">
+<p class="eyebrow">Design proposal</p>
+<h2 style="flex:0 0 auto; font-family:Zodiak, Georgia, serif; font-size:52px; font-weight:300; line-height:1.15; letter-spacing:0; color:#1f1f1d; opacity:1; filter:blur(0)">The p<i>rocess</i></h2>
+<p class="cap" style="margin-top:24px;transform:translate(0, 14px)">This proposal covers the design of the wedding only:&nbsp;<br>the idea, the look, the spaces and the details.</p>
+</div>
+<div style="position:absolute;left:128px;width:1664px;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));column-gap:40px;top:513px">
+<div class="toc"><p class="label"><span style="color:#A08B58">Chapter I</span></p><h3>The vision</h3><p class="cap">01 · The cover</p><p class="cap">02 · The creative vision</p><p class="cap">03 · Inspiration</p><p class="cap">04 · Color, material &amp; texture</p></div>
+<div class="toc"><p class="label"><span style="color:#A08B58">Chapter II</span></p><h3>The identity</h3><p class="cap">05 · Wedding visual identity</p><p class="cap">06 · Stationery collection</p><p class="cap">07 · Guest touchpoints</p></div>
+<div class="toc"><p class="label"><span style="color:#A08B58">Chapter III</span></p><h3>The spaces</h3><p class="cap">08 · Guest journey</p><p class="cap">09 · Ceremony design</p><p class="cap">10 · Cocktail &amp; welcome</p><p class="cap">11 · Reception &amp; tablescape</p></div>
+<div class="toc"><p class="label"><span style="color:#A08B58">Chapter IV</span></p><h3>The selection</h3><p class="cap">12 · Furniture, floral &amp; lighting</p><p class="cap">13 · Signature design elements</p></div>
+<div class="toc"><p class="label"><span style="color:#A08B58">Chapter V</span></p><h3>The result</h3><p class="cap">14 · 3D visualizations &amp; plans</p><p class="cap">15 · Final overview &amp; approvals</p></div>
+</div>
+<div class="foot"><p>Heja &amp; Boston · Design proposal</p><p class="pn"></p></div>
+</section>
+
+<section id="ch1" class="chapter" data-transition="fade">
+<img src="a/ff668dddd9e84287735208f59efdd7c3.webp" alt="Aerial view of Villa Miani and its gardens above Rome" style="position:absolute;left:0;top:0;width:1920px;height:1080px;object-fit:cover">
+<div style="position:absolute;left:0;top:0;width:1920px;height:1080px;background:#1F1F1D;opacity:0.45"></div>
+<div class="ctext">
+<p class="num">Chapter I</p>
+<h2 style="font-size:85px;font-style:normal;line-height:1.15;text-transform:none">The <i>vision</i></h2>
+<div class="line"></div>
+<p class="sub">Concept, inspiration, color and materials</p>
+</div>
+</section>
+
+<section id="vision" data-transition="fade">
+<div class="col">
+<div class="head"><p class="eyebrow"><span class="enum">02</span> · The creative vision</p><h2>The Golden <i>Garden</i></h2></div>
+<p style="line-height:1.5;font-size:20px;translate:0 141px" data-fit="grow">Villa Miani sits on a hill above Rome, with gardens that look over the whole city. Our idea follows the light of the day. In the afternoon the garden is soft and fresh: white and blush flowers, antique linen, light iron furniture. After sunset the villa turns gold. Crystal chandeliers, tall candelabras and the lit façade warm every table. Two families and two cultures meet in one celebration, from the zaffa at dinner to the first dance under the sky of Rome.</p>
+<div class="keys"><p class="key" style="color:#ffffff;background:#d8d1c8;transform:translate(0, 181px)">Timeless</p><p class="key" style="color:#ffffff;background:#d8d1c8;transform:translate(0, 181px)">Romantic</p><p class="key" style="color:#ffffff;background:#d8d1c8;transform:translate(0, 181px)">Luminous</p><p class="key" style="color:#ffffff;background:#d8d1c8;transform:translate(-358px, 259px)">Roman</p><p class="key" style="color:#ffffff;background:#d8d1c8;transform:translate(0, 181px)">Festive</p></div>
+</div>
+<div class="foot half" id="e2-6lh7op"><p>Heja &amp; Boston · Design proposal</p><p class="pn"></p></div>
+<img class="full" src="a/fc1764762b2014a55822f07534eda282.webp" alt="Render of the dinner set up in front of Villa Miani, seen from the side" id="91642eb7" style="object-position:41.355% 100.0%;position:absolute;top:0;height:1080px;transform:scale(1);left:937px;width:983px;box-sizing:border-box" data-crop="1.0005 41.355% 100%">
+</section>
+
+<section id="moodboard" data-transition="fade" style="background:#FFFFFF">
+<div class="head"><p class="eyebrow"><span class="enum">03</span> · Inspiration &amp; artistic direction</p><h2>Inspiration &amp; <i>mood</i></h2></div>
+<div class="grid" style="display:flex;gap:20px;align-items:flex-start">
+<div style="display:flex;flex-direction:column;gap:20px;width:540px">
+<img src="a/f00d0baa129afbf5f9e41ea3cc77bd2c.jpg" alt="Garden ceremony with white wrought iron chairs, white aisle and floral urns on white pedestals" data-crop="1 53.029% 50%" style="object-position:53.029% 50.0%;width:540px;height:620px;object-fit:cover;display:block;transform:translate(0, 19px)">
+</div>
+<div style="display:flex;flex-direction:column;gap:20px;width:350px">
+<img src="a/d6eafe9ad8cda66f5506de37ae25d75d.jpg" alt="Stone urn with pink roses, green and white hydrangeas and hanging green amaranthus" data-crop="1 50% 66.623%" style="object-position:50.0% 66.623%;width:350px;height:380px;object-fit:cover;display:block;transform:translate(0, 19px)">
+<img src="a/e28104348af2bb05dcf482b24527d064.jpg" alt="White wrought iron chairs above a low bed of pink, white and green hydrangeas and roses" style="width:350px;height:220px;object-fit:cover;display:block;transform:translate(0, 19px)">
+</div>
+<div style="display:flex;flex-direction:column;gap:20px;width:374px">
+<img src="a/5dbf114ab82a542fcfa05d699122b0e9.jpg" alt="Long dinner table with linen cloth, blush napkins, pink glasses, cane chairs and pink and white flowers" data-crop="1 50% 20.275%" style="object-position:50.0% 20.275%;width:374px;height:250px;object-fit:cover;display:block;transform:translate(0, 19px)">
+<img src="a/7df0868e30ec5eee9c5311a09f85f162.jpg" alt="Dinner table at dusk with cane chairs, gold candelabra, candles and pink and white flowers near a glass orangery" style="width:374px;height:350px;object-fit:cover;display:block;transform:translate(0, 19px)">
+</div>
+<div style="display:flex;flex-direction:column;gap:20px;width:340px">
+<img src="a/b30661d418b01e03e81493540c53608b.jpg" alt="White urn on a pedestal with white roses, orchids and green amaranthus against dark hedges" style="width:340px;object-fit:cover;display:block;height:348px;flex:0 0 auto;box-sizing:border-box;transform:translate(0, 19px)">
+<img src="a/ef3a1c21fd24b4f6bdfe715feffa10c0.jpg" alt="White wrought iron chairs with small paper parasols on the seats, among pink and white flowers" style="width:340px;object-fit:cover;display:block;height:248px;flex:0 0 auto;box-sizing:border-box;transform:translate(0, 19px)">
+</div>
+</div>
+<div class="foot"><p>Heja &amp; Boston · Design proposal</p><p class="pn"></p></div>
+</section>
+
+<section id="palette" data-transition="fade">
+<div class="head"><p class="eyebrow"><span class="enum">04</span> · Color story</p><h2>Color <i>palette</i></h2></div>
+<div style="display:flex;flex-direction:column;gap:28px">
+<div style="display:flex;justify-content:space-between"><p class="label">The wedding palette</p></div>
+<div class="grid" style="grid-template-columns:repeat(5,minmax(0,1fr));gap:20px">
+<div style="height:560px;background:#F2F0EB;border:1px solid #D8D1C8;padding:32px;box-sizing:border-box;display:flex;flex-direction:column;justify-content:flex-end;gap:6px"><p style="line-height:1.1;font-family:Zodiak, sans-serif;font-size:30px;transform:translate(0, -38px)" data-fit="grow">Snow <i>white</i></p><p class="label" style="font-size:20px;letter-spacing:3px;color:#1F1F1D;transform:translate(0, -6px)">PANTONE 11-0602 TCX</p><p class="cap" style="color:#1F1F1D">#F2F0EB</p></div>
+<div style="height:560px;background:#EDE6DB;padding:32px;box-sizing:border-box;display:flex;flex-direction:column;justify-content:flex-end;gap:6px"><p style="line-height:1.1;font-family:Zodiak, sans-serif;font-size:30px;transform:translate(0, -38px)" data-fit="grow">Whisper <i>white</i></p><p class="label" style="font-size:20px;letter-spacing:3px;color:#1F1F1D;transform:translate(0, -6px)">PANTONE 11-0701 TCX</p><p class="cap" style="color:#1F1F1D">#EDE6DB</p></div>
+<div style="height:560px;background:#E7CFC7;padding:32px;box-sizing:border-box;display:flex;flex-direction:column;justify-content:flex-end;gap:6px"><p style="line-height:1.1;font-family:Zodiak, sans-serif;font-size:30px;transform:translate(0, -38px)" data-fit="grow">Silver <i>peony</i></p><p class="label" style="font-size:20px;letter-spacing:3px;color:#1F1F1D;transform:translate(0, -6px)">PANTONE 12-1206 TCX</p><p class="cap" style="color:#1F1F1D">#E7CFC7</p></div>
+<div style="height:560px;background:#D6B9B2;padding:32px;box-sizing:border-box;display:flex;flex-direction:column;justify-content:flex-end;gap:6px"><p style="line-height:1.1;font-family:Zodiak, sans-serif;font-size:30px;transform:translate(0, -38px)" data-fit="grow">Rose <i>smoke</i></p><p class="label" style="font-size:20px;letter-spacing:3px;color:#1F1F1D;transform:translate(0, -6px)">PANTONE 14-1506 TPG</p><p class="cap" style="color:#1F1F1D">#D6B9B2</p></div>
+<div style="height:560px;background:#9CAD60;padding:32px;box-sizing:border-box;display:flex;flex-direction:column;justify-content:flex-end;gap:6px"><p style="line-height:1.1;font-family:Zodiak, sans-serif;font-size:30px;transform:translate(0, -38px)" data-fit="grow">Herbal <i>garden</i></p><p class="label" style="font-size:20px;letter-spacing:3px;color:#1F1F1D;transform:translate(0, -6px)">PANTONE 15-0336 TCX</p><p class="cap" style="color:#1F1F1D">#9CAD60</p></div>
+</div>
+</div>
+<div class="foot"><p>Heja &amp; Boston · Design proposal</p><p class="pn"></p></div>
+</section>
+
+<section id="materials" data-transition="fade">
+<div class="head"><p class="eyebrow"><span class="enum">04</span> · Material &amp; texture story</p><h2>Materials &amp; <i>textures</i></h2></div>
+<div class="grid" style="grid-template-columns:repeat(6,minmax(0,1fr));gap:28px">
+<div class="cell"><img class="ph" alt="Material swatch: Antique linen" style="width:254px;height:430px;transform:translate(0, 46px)" src="a/3c3fc4dad97c18a6664cf40e04e83923.webp"><p class="label" style="transform:translate(0, 56px)">Antique linen</p><p class="cap" style="transform:translate(0, 56px)">Tablecloths</p></div>
+<div class="cell"><img class="ph" alt="Material swatch: Blush satin" style="width:254px;height:430px;transform:translate(0, 46px);filter:saturate(1.5)" src="a/7117efef8cc7aed459741769d0e83d61.webp"><p class="label" style="transform:translate(0, 56px)">Blush satin</p><p class="cap" style="transform:translate(0, 56px)">Napkins</p></div>
+<div class="cell"><img class="ph" alt="Material swatch: Beige velvet" style="width:254px;height:430px;transform:translate(0, 46px)" src="a/1f5a4143ceb1dfec11269f15ac1182d1.webp"><p class="label" style="transform:translate(0, 56px)">Vienna straw</p><p class="cap" style="transform:translate(0, 56px)">Chairs</p></div>
+<div class="cell"><img class="ph" alt="Material swatch: Crystal" style="width:254px;height:430px;transform:translate(0, 46px)" src="a/8eea7e0f9949d59436a9518e8834ae55.webp"><p class="label" style="transform:translate(0, 56px)">Crystal</p><p class="cap" style="transform:translate(0, 56px)">Chandeliers, glasses</p></div>
+<div class="cell"><img class="ph" alt="Material swatch: White iron" style="width:254px;height:430px;transform:translate(0, 46px)" src="a/524fa764068a89e8a37e4479c105bc8f.webp"><p class="label" style="transform:translate(0, 56px)">White iron</p><p class="cap" style="transform:translate(0, 56px)">Cocktail furniture</p></div>
+<div class="cell"><img class="ph" alt="Material swatch: Gold steel" style="object-position:100.0% 0.0%;width:254px;height:430px;transform:translate(0, 46px)" src="a/26ec1e2f3216ac6d9779f69a79f95e6e.webp" data-crop="1.4936 100% 0%"><p class="label" style="transform:translate(0, 56px)">Gold steel</p><p class="cap" style="transform:translate(0, 56px)">Bistro tables</p></div>
+</div>
+<p class="cap" style="transform:translate(0, 46px)">Matte linen and soft velvet next to shiny crystal and gold: light by day, warm by candlelight.</p>
+<div class="foot"><p>Heja &amp; Boston · Design proposal</p><p class="pn"></p></div>
+</section>
+
+<section id="ch2" class="chapter" data-transition="fade">
+<img src="a/b50ab1c78c32eaf59c2a0a50481e914d.webp" alt="Top view render of the dinner with the H and B monogram on the dance floor" style="object-position:50.0% 62.535%;position:absolute;left:0;top:0;width:1920px;height:1080px;object-fit:cover" data-crop="1 50% 62.535%">
+<div style="position:absolute;width:1920px;height:1080px;background:#1F1F1D;opacity:0.6;top:50%;left:50%;transform:translate(-50%, -50%)"></div>
+<div class="ctext">
+<p class="num">Chapter II</p>
+<h2 data-fit="grow" style="font-size:85px;font-style:normal;line-height:1.15;text-transform:none">The <i>identity</i></h2>
+<div class="line"></div>
+<p class="sub">Monogram, stationery and guest details</p>
+</div>
+</section>
+
+<section id="identity" data-transition="fade" class="ivory id-slide" style="background:#ffffff">
+<div class="head"><p class="eyebrow"><span class="enum">05</span> · Wedding visual identity</p><h2 style="width:585px;min-height:68px;box-sizing:border-box;flex:0 0 auto">The <i>Monogram</i></h2></div>
+<div class="id-left" style="position:absolute;width:880px;display:flex;flex-direction:column;gap:22px;left:1011px;top:292px">
+<p class="label" style="transform:translate(0, -141px)">Typefaces</p>
+<div class="id-font"><p class="spec ff-pinyon" style="font-size:60px;transform:translate(0, -112px)" data-fit="grow">Heja Boston</p><p class="cap" style="transform:translate(0, -112px)">Bickham Script Pro (shown here in Pinyon Script) · monogram and signature</p></div>
+<div class="id-font"><p class="spec ff-gv" style="font-size:50px;transform:translate(0, -87px)" data-fit="grow">Grazie!</p><p class="cap" style="transform:translate(0, -87px)">Great Vibes · script titles</p></div>
+<div class="id-font"><p class="spec ff-cg" style="transform:translate(0, -56px)">Thank you for being here to celebrate with us.</p><p class="cap" style="transform:translate(0, -56px)">Cormorant Garamond Regular · text</p></div>
+<div class="id-font"><p class="spec ff-ms" style="transform:translate(0, -33px)">HEJA &amp; BOSTON</p><p class="cap" style="transform:translate(0, -33px)">Montserrat Light, wide letter spacing · names and labels</p></div>
+<p class="label" style="margin-top:14px">Colours</p>
+<div style="display:flex;gap:40px">
+<div class="sw"><x-shape kind="rect" style="width:88px;height:88px;flex:0 0 auto;background:#A08B58"></x-shape><div><p class="sw-n">Antique gold</p><p class="sw-h">#A08B58</p></div></div>
+<div class="sw"><x-shape kind="rect" style="width:88px;height:88px;flex:0 0 auto;background:#89857F"></x-shape><div><p class="sw-n">Warm grey</p><p class="sw-h">#89857F</p></div></div>
+<div class="sw"><x-shape kind="rect" style="width:88px;height:88px;flex:0 0 auto;background:#FAF9F6;border:1px solid #D8D1C8;box-sizing:border-box"></x-shape><div><p class="sw-n">Ivory</p><p class="sw-h">#FAF9F6</p></div></div>
+</div>
+</div>
+<div style="position:absolute;width:642px;display:flex;align-items:center;gap:32px;top:310px;left:200px">
+<img src="a/e7d7a841624a71a63d55c135aab6ff11.png" alt="Heja &amp; Boston crest: H&amp;B monogram in an antique gold shield with engraved roses" style="width:330px;height:330px;flex:0 0 auto;object-fit:contain">
+<div style="display:flex;flex-direction:column;gap:12px"><p class="label"><span style="color:#A08B58">01</span> · Variant one</p><p class="cap" style="white-space:normal">The crest. Main logo for the invitation, save the date, programme, menu, signage, welcome bags,wax seals, stickers, place cards and petal cones and gift packaging.</p></div>
+</div>
+<div style="position:absolute;width:642px;display:flex;align-items:center;gap:32px;bottom:129px;left:200px">
+<img src="a/7cca7add0fb3d1af6385679e759ba6ee.png" id="9a181822" style="width:330px;height:330px;flex:0 0 auto;object-fit:contain">
+<div style="display:flex;flex-direction:column;gap:12px"><p class="label"><span style="color:#A08B58">02</span> · Variant two</p><p class="cap" style="white-space:normal">Dance floor</p></div>
+</div>
+<div class="foot"><p>Heja &amp; Boston · Design proposal</p><p class="pn"></p></div>
+</section>
+
+<section id="stationery-before" data-transition="fade">
+<div class="head"><p class="eyebrow"><span class="enum">06</span> · Bespoke stationery collection</p><h2>Before <i>the day</i></h2></div>
+<div class="grid" style="grid-template-columns:repeat(4,minmax(0,1fr));gap:32px">
+<div class="cell"><img class="ph" alt="Save the date" style="width:392px;height:420px;object-fit:cover;transform:translate(0, 77px)" src="a/79f21f20335a44e2598709f3a34ba7c6.webp"><p class="label" style="transform:translate(0, 77px)">Save the date</p><p class="cap" style="transform:translate(0, 77px)">First news to the guests, sent months before</p></div>
+<div class="cell"><img class="ph" alt="Invitation suite" style="width:392px;height:420px;object-fit:cover;transform:translate(0, 77px)" src="a/c38535cdce5c8057e9e01c2c395a05f4.webp"><p class="label" style="transform:translate(0, 77px)">Invitation</p><p class="cap" style="transform:translate(0, 77px)">Main card with the H&amp;B crest and the wedding details</p></div>
+<div class="cell"><img class="ph" alt="RSVP and wedding website" style="width:392px;height:420px;object-fit:cover;transform:translate(0, 77px)" src="a/d6aeabdf08572a92a800033ae8fa03aa.webp"><p class="label" style="transform:translate(0, 77px)">RSVP &amp; website</p><p class="cap" style="transform:translate(0, 77px)">Reply card or online RSVP on the wedding website</p></div>
+<div class="cell"><img class="ph" alt="Envelopes and print finishes" style="width:392px;height:420px;object-fit:cover;transform:translate(0, 77px)" src="a/0f13c4a944101147b75eda25a4b13252.webp"><p class="label" style="transform:translate(0, 77px)">Envelopes &amp; finishes</p><p class="cap" style="transform:translate(0, 77px)">Lined envelopes, wax seal, ribbon and print finishes</p></div>
+</div>
+<div class="foot"><p>Heja &amp; Boston · Design proposal</p><p class="pn"></p></div>
+</section>
+
+<section id="stationery" data-transition="fade">
+<div class="head"><p class="eyebrow"><span class="enum">06</span> · Bespoke stationery collection</p><h2>Welcome &amp; <i>ceremony</i></h2></div>
+<div class="grid" style="grid-template-columns:repeat(3,minmax(0,1fr));gap:28px 32px">
+<div class="cell"><img class="ph" alt="Stationery mockup: Welcome sign" src="a/96f8d06e94728e75600d01dd7d0f2b0d.webp" style="object-position:50.0% 65.077%;width:533px;height:440px;object-fit:cover;transform:translate(0, 82px)" data-crop="1 50% 65.077%"><p class="label" style="transform:translate(0, 82px)">Welcome sign</p><p class="cap" style="transform:translate(0, 82px)">Guest arrival</p></div>
+<div class="cell"><img class="ph" alt="Order of ceremony" style="object-position:37.127% 79.843%;width:533px;height:440px;object-fit:cover;transform:translate(0, 82px)" src="a/9b1014d2ccb223b5cb855de8ba5eae24.webp" data-crop="1.2706 37.127% 79.843%"><p class="label" style="transform:translate(0, 82px)">Programme</p><p class="cap" style="transform:translate(0, 82px)">Order of the ceremony, on the chairs</p></div>
+<div class="cell"><img class="ph" alt="Stationery mockup: Seating chart" src="a/b5364b36905e7b3ad1ce178206013448.webp" style="object-position:50.0% 24.263%;width:533px;height:440px;object-fit:cover;transform:translate(0, 82px)" data-crop="1 50% 24.263%"><p class="label" style="transform:translate(0, 82px)">Seating chart</p><p class="cap" style="transform:translate(0, 82px)">Before dinner, under the portico</p></div>
+</div>
+<div class="foot"><p>Heja &amp; Boston · Design proposal</p><p class="pn"></p></div>
+</section>
+
+<section id="stationery-table" data-transition="fade">
+<div class="head"><p class="eyebrow"><span class="enum">06</span> · Bespoke stationery collection</p><h2>At <i>the table</i></h2></div>
+<div class="grid" style="grid-template-columns:repeat(4,minmax(0,1fr));gap:28px 32px">
+<div class="cell"><img class="ph" alt="Stationery mockup: Menu" src="a/0b2801e43f8b212bc42e077cf2af4bb4.webp" style="width:392px;height:440px;object-fit:cover;transform:translate(0, 82px)"><p class="label" style="transform:translate(0, 82px)">Menu</p><p class="cap" style="transform:translate(0, 82px)">On every charger plate</p></div>
+<div class="cell"><img class="ph" alt="Place cards" style="object-position:64.097% 37.398%;width:392px;height:440px;object-fit:cover;transform:translate(0, 82px)" src="a/d2901c1fbe026096f10dea9497759559.webp" data-crop="1.9279 64.097% 37.398%"><p class="label" style="transform:translate(0, 82px)">Place cards</p><p class="cap" style="transform:translate(0, 82px)">Guest name at each seat</p></div>
+<div class="cell"><img class="ph" alt="Stationery mockup: Table names" src="a/1b2a82ecd35c94262f3b622479b6b6da.webp" style="width:392px;height:440px;object-fit:cover;transform:translate(0, 82px)"><p class="label" style="transform:translate(0, 82px)">Table numbers</p><p class="cap" style="transform:translate(0, 82px)">Imperial and round tables</p></div>
+<div class="cell"><img class="ph" alt="Bar menu" style="width:392px;height:440px;object-fit:cover;transform:translate(0, 82px)" src="a/bd525960fe05e181c608f769724f3b50.webp"><p class="label" style="transform:translate(0, 82px)">Bar menu</p><p class="cap" style="transform:translate(0, 82px)">Signature drinks at the bar</p></div>
+</div>
+<div class="foot"><p>Heja &amp; Boston · Design proposal</p><p class="pn"></p></div>
+</section>
+
+<section id="stationery-specs" data-transition="fade">
+<div class="head"><p class="eyebrow"><span class="enum">06</span> · Bespoke stationery collection</p><h2>Paper &amp; <i>print</i></h2></div>
+<table class="spec"><tr class="thead"><th>Item</th><th>Paper</th><th>Size</th><th>Technique</th><th>Colours</th><th>Quantity</th></tr><tr><td>Save the date</td><td><span class="tbd">[to be defined]</span></td><td><span class="tbd">[to be defined]</span></td><td><span class="tbd">[to be defined]</span></td><td><span class="tbd">[to be defined]</span></td><td><span class="tbd">[to be defined]</span></td></tr><tr><td>Invitation</td><td><span class="tbd">[to be defined]</span></td><td><span class="tbd">[to be defined]</span></td><td><span class="tbd">[to be defined]</span></td><td><span class="tbd">[to be defined]</span></td><td><span class="tbd">[to be defined]</span></td></tr><tr><td>RSVP card</td><td><span class="tbd">[to be defined]</span></td><td><span class="tbd">[to be defined]</span></td><td><span class="tbd">[to be defined]</span></td><td><span class="tbd">[to be defined]</span></td><td><span class="tbd">[to be defined]</span></td></tr><tr><td>Envelopes</td><td><span class="tbd">[to be defined]</span></td><td><span class="tbd">[to be defined]</span></td><td><span class="tbd">[to be defined]</span></td><td><span class="tbd">[to be defined]</span></td><td><span class="tbd">[to be defined]</span></td></tr><tr><td>Welcome sign</td><td><span class="tbd">[to be defined]</span></td><td><span class="tbd">[to be defined]</span></td><td><span class="tbd">[to be defined]</span></td><td><span class="tbd">[to be defined]</span></td><td><span class="tbd">[to be defined]</span></td></tr><tr><td>Programme</td><td><span class="tbd">[to be defined]</span></td><td><span class="tbd">[to be defined]</span></td><td><span class="tbd">[to be defined]</span></td><td><span class="tbd">[to be defined]</span></td><td><span class="tbd">[to be defined]</span></td></tr><tr><td>Seating chart</td><td><span class="tbd">[to be defined]</span></td><td><span class="tbd">[to be defined]</span></td><td><span class="tbd">[to be defined]</span></td><td><span class="tbd">[to be defined]</span></td><td><span class="tbd">[to be defined]</span></td></tr><tr><td>Escort cards</td><td><span class="tbd">[to be defined]</span></td><td><span class="tbd">[to be defined]</span></td><td><span class="tbd">[to be defined]</span></td><td><span class="tbd">[to be defined]</span></td><td><span class="tbd">[to be defined]</span></td></tr><tr><td>Menu</td><td><span class="tbd">[to be defined]</span></td><td><span class="tbd">[to be defined]</span></td><td><span class="tbd">[to be defined]</span></td><td><span class="tbd">[to be defined]</span></td><td><span class="tbd">[to be defined]</span></td></tr><tr><td>Place cards</td><td><span class="tbd">[to be defined]</span></td><td><span class="tbd">[to be defined]</span></td><td><span class="tbd">[to be defined]</span></td><td><span class="tbd">[to be defined]</span></td><td><span class="tbd">[to be defined]</span></td></tr><tr><td>Table numbers</td><td><span class="tbd">[to be defined]</span></td><td><span class="tbd">[to be defined]</span></td><td><span class="tbd">[to be defined]</span></td><td><span class="tbd">[to be defined]</span></td><td><span class="tbd">[to be defined]</span></td></tr><tr><td>Bar menu</td><td><span class="tbd">[to be defined]</span></td><td><span class="tbd">[to be defined]</span></td><td><span class="tbd">[to be defined]</span></td><td><span class="tbd">[to be defined]</span></td><td><span class="tbd">[to be defined]</span></td></tr></table>
+<p class="cap">Mockups or prototypes for approval before printing.</p>
+<div class="foot"><p>Heja &amp; Boston · Design proposal</p><p class="pn"></p></div>
+</section>
+
+<section id="touchpoints" data-transition="fade">
+<div class="head"><p class="eyebrow"><span class="enum">07</span> · Signature details &amp; guest touchpoints</p><h2>Gifts &amp; <i>packaging</i></h2></div>
+<div class="grid" style="grid-template-columns:repeat(4,minmax(0,1fr));gap:28px 32px">
+<div class="cell"><img class="ph" alt="Welcome bags" style="width:392px;height:440px;object-fit:cover;transform:translate(0, 82px)" src="a/bb7b673a7af81b32178807dbe6e77b39.webp"><p class="label" style="transform:translate(0, 82px)">Welcome bags</p><p class="cap" style="transform:translate(0, 82px)">In the hotel rooms on arrival</p></div>
+<div class="cell"><img class="ph" alt="Gift boxes" style="width:392px;height:440px;object-fit:cover;transform:translate(0, 82px)" src="a/b7771a6e3667085724fc5c1e17145620.webp"><p class="label" style="transform:translate(0, 82px)">Gift boxes</p><p class="cap" style="transform:translate(0, 82px)">For family and the wedding party</p></div>
+<div class="cell"><img class="ph" alt="Packaging and ribbon" style="width:392px;height:440px;object-fit:cover;transform:translate(0, 82px)" src="a/0402a6129fe696e6eedb846af82c3f79.webp"><p class="label" style="transform:translate(0, 82px)">Packaging &amp; ribbon</p><p class="cap" style="transform:translate(0, 82px)">Ivory paper, blush satin ribbon, H&amp;B seal</p></div>
+<div class="cell"><img class="ph" alt="Favours" style="width:392px;height:440px;object-fit:cover;transform:translate(0, 82px)" src="a/86c4f9bfc38f91ed655f71177841df2d.webp"><p class="label" style="transform:translate(0, 82px)">Favours</p><p class="cap" style="transform:translate(0, 82px)">A small gift at each seat</p></div>
+</div>
+<div class="foot"><p>Heja &amp; Boston · Design proposal</p><p class="pn"></p></div>
+</section>
+
+<section id="touchpoints-details" data-transition="fade">
+<div class="head"><p class="eyebrow"><span class="enum">07</span> · Signature details &amp; guest touchpoints</p><h2>Comfort &amp; <i>details</i></h2></div>
+<div class="grid" style="grid-template-columns:repeat(4,minmax(0,1fr));gap:28px 32px">
+<div class="cell"><img class="ph" alt="Napkins" style="width:392px;height:440px;object-fit:cover;transform:translate(0, 82px)" src="a/d508fba1442df97ccc8a729c5bba1b93.webp"><p class="label" style="transform:translate(0, 82px)">Napkins</p><p class="cap" style="transform:translate(0, 82px)">Blush satin, knotted on the charger plate</p></div>
+<div class="cell"><img class="ph" alt="Amenities" style="width:392px;height:440px;object-fit:cover;transform:translate(0, 82px)" src="a/d714afade94ce61f40771ae134e13b00.webp"><p class="label" style="transform:translate(0, 82px)">Amenities</p><p class="cap" style="transform:translate(0, 82px)">Baskets in the guest bathrooms</p></div>
+<div class="cell"><img class="ph" alt="Ceremony comfort" src="a/bcb72e1fe50f99e0c30b0813ae79b9f3.webp" style="width:392px;height:440px;object-fit:cover;transform:translate(0, 82px)"><p class="label" style="transform:translate(0, 82px)">Ceremony comfort</p><p class="cap" style="transform:translate(0, 82px)">Parasols and fans on the ceremony chairs</p></div>
+<div class="cell"><img class="ph" alt="Personalised elements" style="width:392px;height:440px;object-fit:cover;transform:translate(0, 82px)" src="a/0c0e28779a2edb08c0c7d806e01fb5d4.webp"><p class="label" style="transform:translate(0, 82px)">Personalised details</p><p class="cap" style="transform:translate(0, 82px)">Monogram on fans, petal cones and tags</p></div>
+</div>
+<div class="foot"><p>Heja &amp; Boston · Design proposal</p><p class="pn"></p></div>
+</section>
+
+<section id="touchpoints-priority" data-transition="fade">
+<div class="head"><p class="eyebrow"><span class="enum">07</span> · Signature details &amp; guest touchpoints</p><h2>Essential or <i>optional</i></h2></div>
+<table class="spec" style="transform:translate(0, 85px)"><tr class="thead"><th>Element</th><th>Where</th><th>Essential or optional</th></tr><tr><td>Welcome bags</td><td>Hotels</td><td><span class="tbd">[to be defined]</span></td></tr><tr><td>Gift boxes</td><td>Family and wedding party</td><td><span class="tbd">[to be defined]</span></td></tr><tr><td>Packaging &amp; ribbon</td><td>All gifts</td><td><span class="tbd">[to be defined]</span></td></tr><tr><td>Napkins</td><td>Dinner</td><td><span class="tbd">[to be defined]</span></td></tr><tr><td>Favours</td><td>Dinner</td><td><span class="tbd">[to be defined]</span></td></tr><tr><td>Amenities</td><td>Guest bathrooms</td><td><span class="tbd">[to be defined]</span></td></tr><tr><td>Parasols &amp; fans</td><td>Ceremony</td><td><span class="tbd">[to be defined]</span></td></tr><tr><td>Flip-flops &amp; heel stoppers</td><td>Party</td><td><span class="tbd">[to be defined]</span></td></tr><tr><td>Petal cones</td><td>Ceremony exit</td><td><span class="tbd">[to be defined]</span></td></tr><tr><td>Personalised details</td><td>All areas</td><td><span class="tbd">[to be defined]</span></td></tr></table>
+<div class="foot"><p>Heja &amp; Boston · Design proposal</p><p class="pn"></p></div>
+</section>
+
+<section id="ch3" class="chapter" data-transition="fade">
+<img src="a/2f3bb2bd48b1b8633216e63bafe79d26.webp" alt="Render of the ceremony in the Secret Garden with Rome in the background" style="position:absolute;left:0;top:0;width:1920px;height:1080px;object-fit:cover">
+<div style="position:absolute;left:0;top:0;width:1920px;height:1080px;background:#1F1F1D;opacity:0.45"></div>
+<div class="ctext">
+<p class="num">Chapter III</p>
+<h2 data-fit="grow" style="font-size:85px;font-style:normal;line-height:1.15;text-transform:none">The <i>spaces</i></h2>
+<div class="line"></div>
+<p class="sub">From the ceremony to the dance floor</p>
+</div>
+</section>
+
+<section id="journey" data-transition="fade">
+<div class="head"><p class="eyebrow"><span class="enum">08</span> · Guest journey &amp; spatial concept</p><h2>Guest <i>journey</i></h2></div>
+<img src="a/5ff69b6bfe5eadef8aadfade77adcd73.webp" alt="Aerial render of Villa Miani gardens with the ceremony and cocktail set up" data-crop="1 50% 82.925%" style="object-position:50.0% 82.925%;width:1664px;object-fit:cover;transform:translate(0, 19px);height:421px;flex:0 0 auto;box-sizing:border-box">
+<div class="grid" style="grid-template-columns:repeat(6,minmax(0,1fr));gap:28px">
+<div class="cell" style="border-top:2px solid #D8D1C8;padding-top:20px;translate:0 19px"><p class="eyebrow">01</p><h3>Welcome drink</h3><p class="cap">Guarda Roma Terrace</p></div>
+<div class="cell" style="border-top:2px solid #D8D1C8;padding-top:20px;translate:0 19px"><p class="eyebrow">02</p><h3>Ceremony</h3><p class="cap">Secret Garden</p></div>
+<div class="cell" style="border-top:2px solid #D8D1C8;padding-top:20px;translate:0 19px"><p class="eyebrow">03</p><h3>Cocktail</h3><p class="cap">Italian Garden</p></div>
+<div class="cell" style="border-top:2px solid #D8D1C8;padding-top:20px;translate:0 19px"><p class="eyebrow">04</p><h3>Dinner</h3><p class="cap">In front of the villa</p></div>
+<div class="cell" style="border-top:2px solid #D8D1C8;padding-top:20px;translate:0 19px"><p class="eyebrow">05</p><h3>Cake</h3><p class="cap">First floor terrace</p></div>
+<div class="cell" style="border-top:2px solid #D8D1C8;padding-top:20px;translate:0 19px"><p class="eyebrow">06</p><h3>Party</h3><p class="cap">Outside, then inside</p></div>
+</div>
+<div class="foot"><p>Heja &amp; Boston · Design proposal</p><p class="pn"></p></div>
+</section>
+
+<section id="ceremony" data-transition="fade">
+<img class="bleed" src="a/753bc4bfbf6fce3647be88a35a6baa3d.webp" alt="Render of the ceremony aisle in the Secret Garden, with floral urns on columns at the entrance" data-crop="1 13.593% 50%" style="object-position:13.593% 50.0%;width:984px;box-sizing:border-box">
+<div class="col">
+<div class="head"><p class="eyebrow"><span class="enum">09</span> · Ceremony design</p><h2>The Secret <i>Garden</i></h2></div>
+<p style="font-size:26px;translate:0 148px">A white aisle opens between two pairs of stone columns, each with a tall urn of white and blush flowers. Rome is the backdrop.</p>
+<ul class="list" style="translate:0 148px">
+<li>Ceremony stage and catwalk</li>
+<li>230 Liberty chairs</li>
+<li>2 sets of 3 floral urns at the aisle entrance</li>
+<li>Floral runner on both sides of the aisle</li>
+<li>Floral ceremony backdrop</li>
+<li>60 petal cones for the exit</li>
+</ul>
+</div>
+<div class="foot half"><p>Heja &amp; Boston · Design proposal</p><p class="pn"></p></div>
+</section>
+
+<section id="ceremony-plan" data-transition="fade" style="background:#FFFFFF">
+<div class="head"><p class="eyebrow"><span class="enum">09</span> · Ceremony design</p><h2>Ceremony <i>layout</i></h2></div>
+<div style="display:flex;gap:24px">
+<div style="width:820px;display:flex;flex-direction:column;gap:16px">
+<img src="a/ec8bb3c2fc5fe5a4869cb4cda69653a0.webp" alt="Ceremony seating plan: 12 rows with 9 seats per side" data-crop="1.0711 49.442% 56.409%" style="object-position:49.442% 56.409%;background:#FFFFFF;transform:translate(0, -12px);width:739px;height:631px;box-sizing:border-box;flex:0 0 auto">
+<p class="cap" style="font-size:16px" data-fit="grow">12 rows, 9 seats per side: 216 chairs. The first two rows are for the immediate families.</p>
+</div>
+<div style="flex:1;display:flex;flex-direction:column;gap:20px">
+<img src="a/70e889170f5426ee671da85f71ad8eda.webp" alt="Top view render of the ceremony in the garden" data-crop="1 50% 69.672%" style="object-position:50.0% 69.672%;object-fit:cover;width:949px;height:635px;transform:translate(0, -272px);box-sizing:border-box;flex:0 0 auto">
+<img src="a/2f3bb2bd48b1b8633216e63bafe79d26.webp" alt="Render of the ceremony seen from behind the guests, with Rome in the background" data-crop="1.2736 32.782% 96.225%" style="object-position:32.782% 96.225%;object-fit:cover;transform:translate(0, -296px);width:950px;height:452px;box-sizing:border-box;flex:0 0 auto">
+</div>
+</div>
+<div class="foot half" style="position:absolute;bottom:64px;left:128px;width:700px;box-sizing:border-box" id="82290ed8"><p>Heja &amp; Boston · Design proposal</p><p class="pn"></p></div>
+</section>
+
+<section id="cocktail" data-transition="fade" style="align-items:flex-end">
+<img src="a/8cda3f28b63ff7311183fc541df247f9.webp" alt="Aerial render of the cocktail area in the Italian Garden, with white umbrellas around the fountain" style="object-position:38.452% 50.0%;position:absolute;left:0;top:0;height:1080px;object-fit:cover;width:927px;box-sizing:border-box" data-crop="1 38.452% 50%">
+<div class="col" style="width:760px">
+<div class="head"><p class="eyebrow"><span class="enum">10</span> · Cocktail &amp; welcome experience</p><h2>The Italian<br><i>Garden</i></h2></div>
+<ul class="list" style="translate:0 104px">
+<li>4 lounge islands, each with a white cube, 2 sofas and 2 armchairs</li>
+<li>10 white iron bistro tables</li>
+<li>12 white iron tables with 4 chairs each</li>
+<li>8 ivory umbrellas</li>
+<li>22 small flower vases, moved to the lounges after the cocktail</li>
+<li>2 floral arrangements on the bar</li>
+<li>5 crystal imperial chandeliers under the patio porches</li>
+</ul>
+</div>
+<div class="foot" style="left:1032px;width:760px"><p>Heja &amp; Boston · Design proposal</p><p class="pn"></p></div>
+</section>
+
+<section id="reception" data-transition="fade">
+<img class="bleed" src="a/a9eb3bffbf2d011dd3d16787a662dd9b.webp" alt="Render of the dinner in front of Villa Miani by day, with imperial and round tables around the dance floor" style="object-position:7.925% 100.0%;width:996px;box-sizing:border-box" data-crop="1.1647 7.925% 100%">
+<div class="col">
+<div class="head"><p class="eyebrow"><span class="enum">11</span> · Reception &amp; tablescape design</p><h2>The <i>dinner</i></h2></div>
+<ul class="list" style="translate:0 148px">
+<li>2 imperial tables for 24 guests each</li>
+<li>18 round tables and the bride &amp; groom table</li>
+<li>Monet chairs</li>
+<li>Antique linen tablecloths: 22 round, 8 rectangular</li>
+<li>Blush satin napkins and Melodia glasses</li>
+<li>Floral runner on the imperial tables</li>
+<li>9 round tables with tall candelabras, 9 with low arrangements</li>
+<li>Bride &amp; groom table decor</li>
+</ul>
+</div>
+<div class="foot half"><p>Heja &amp; Boston · Design proposal</p><p class="pn"></p></div>
+</section>
+
+<section id="tablescape" data-transition="fade" style="flex-direction:row;gap:64px;background:#FFFFFF">
+<div style="width:1060px;display:flex;flex-direction:column;gap:40px">
+<div class="head"><p class="eyebrow"><span class="enum">11</span> · Reception &amp; tablescape design</p><h2>Mise en <i>place</i></h2></div>
+<img src="a/305a7fbc5f71838882b66fd47e3e5dbe.webp" alt="Dinner mise en place: Monet chair, antique linen tablecloth, blush satin napkin, gold candelabra, glasses and flowers" style="object-fit:contain;background:#FFFFFF;width:1120px;height:630px;flex:0 0 auto;transform:translate(-60px, 0);box-sizing:border-box">
+</div>
+<div style="flex:1;display:flex;flex-direction:column;gap:22px;padding-top:140px">
+<p class="label" style="transform:translate(4px, 99px)">Chair</p><p class="cap" style="transform:translate(4px, 85px)">Monet chair</p>
+<p class="label" style="transform:translate(4px, 99px)">Linen</p><p class="cap" style="transform:translate(4px, 85px)">Antique linen tablecloth, blush satin napkin</p>
+<p class="label" style="transform:translate(4px, 99px)">Glassware</p><p class="cap" style="transform:translate(4px, 85px)">Melodia water, white and red wine glasses</p>
+<p class="label" style="transform:translate(4px, 99px)">Centerpieces</p><p class="cap" style="transform:translate(4px, 85px)">Gold candelabras or low floral arrangements</p>
+<p class="label" style="transform:translate(4px, 99px)">Charger plates</p><p class="cap" style="transform:translate(4px, 85px)">Ralph</p>
+</div>
+<div class="foot"><p>Heja &amp; Boston · Design proposal</p><p class="pn"></p></div>
+</section>
+
+<section id="cake" data-transition="fade" style="align-items:flex-end">
+<img src="a/c7d8f592611cb1e8ce18bf186a8bf8ef.webp" alt="White tiered wedding cake with soft folds on a black stand" style="object-position:51.327% 40.234%;animation-name:bf-fade !important;transform-origin:51.327% 40.234%;transform:scale(1.8371);clip-path:inset(18.333% 22.179% 27.233% 23.388%);position:absolute;left:0;top:0;height:1080px;object-fit:cover;width:915px;box-sizing:border-box" data-crop="1.8371 51.327% 40.234%">
+<div class="col" style="width:760px">
+<div class="head"><p class="eyebrow"><span class="enum">11</span> · Reception &amp; tablescape design</p><h2>The <i>cake</i></h2></div>
+<div class="grid" style="grid-template-columns:220px minmax(0,1fr);gap:24px 32px">
+<p class="label" style="translate:0 178px">Cake</p><p class="cap" style="translate:0 178px">White tiered cake with soft folds</p>
+<p class="label" style="translate:0 178px">Flavour</p><p class="cap" style="translate:0 178px">Chantilly cream and chocolate chips</p>
+<p class="label" style="translate:0 178px">Size</p><p class="cap" style="translate:0 178px">1.20 m from the table</p>
+<p class="label" style="translate:0 178px">Place</p><p class="cap" style="translate:0 178px">First floor terrace</p>
+<p class="label" style="translate:0 178px">Moment</p><p class="cap" style="translate:0 178px">Cake cutting at 22:30, with sparklers</p>
+</div>
+</div>
+<div class="foot" style="left:1032px;width:760px"><p>Heja &amp; Boston · Design proposal</p><p class="pn"></p></div>
+</section>
+
+<section id="dancefloor" data-transition="fade">
+<img alt="The dance floor with the H&amp;B monogram and the DJ stage in front of the villa" style="position:absolute;right:0;top:0;width:915px;height:1080px;object-fit:cover" src="a/e5701b0656e19bd438cd0a010bd59094.webp">
+<div class="col" style="width:760px">
+<div class="head"><p class="eyebrow"><span class="enum">11</span> · Reception &amp; tablescape design</p><h2>The <i>dance floor</i></h2></div>
+<div class="grid" style="grid-template-columns:220px minmax(0,1fr);gap:24px 32px;margin-top:178px">
+<p class="label" style="translate:0 71px">Floor</p><p class="cap" style="translate:0 71px">White dance floor with the H&amp;B monogram</p>
+<p class="label" style="translate:0 71px">Stage</p><p class="cap" style="translate:0 71px">Low white stage with the DJ booth and speakers</p>
+<p class="label" style="translate:0 71px">Place</p><p class="cap" style="translate:0 71px">In front of the villa, between the dinner tables</p>
+<p class="label" style="translate:0 71px">Moment</p><p class="cap" style="translate:0 71px">First dances at 22:00, with sparklers</p>
+</div>
+</div>
+<div class="foot" style="width:760px"><p>Heja &amp; Boston · Design proposal</p><p class="pn"></p></div>
+</section>
+
+<section id="ch4" class="chapter" data-transition="fade">
+<img src="a/5b4252480ea2cc1eb8aa5184985ea219.webp" alt="Aerial render of the dinner set up in front of Villa Miani" style="position:absolute;left:0;top:0;width:1920px;height:1080px;object-fit:cover">
+<div style="position:absolute;left:0;width:1920px;height:1080px;background:#1F1F1D;opacity:0.45;top:50%;transform:translateY(-50%)"></div>
+<div class="ctext">
+<p class="num">Chapter IV</p>
+<h2 data-fit="grow" style="font-size:85px;font-style:normal;line-height:1.15;text-transform:none">The <i>selection</i></h2>
+<div class="line"></div>
+<p class="sub">Furniture, flowers, light and signature pieces</p>
+</div>
+</section>
+
+<section id="furniture" data-transition="fade">
+<div class="head"><p class="eyebrow"><span class="enum">12</span> · Furniture selection</p><h2>Ceremony <i>and cocktail</i></h2></div>
+<div class="grid" style="grid-template-columns:repeat(3,minmax(0,1fr));gap:36px 32px;padding-top:35px">
+<div class="cell" style="display:flex;flex-direction:column;align-items:center"><div class="pic" style="width:100%;height:190px;display:flex;justify-content:center;align-items:flex-end"><img class="ph" alt="Cut-out photo: Liberty chair" src="a/789f831e81214bace1676d00372f0943.webp" style="width:440px;height:190px;object-fit:contain;object-position:50% 100%;background:none;flex:0 0 auto"></div><p class="label" style="text-align:center">Liberty chair</p><p class="cap" style="text-align:center">230 ceremony · 48 cocktail</p></div>
+<div class="cell" style="display:flex;flex-direction:column;align-items:center"><div class="pic" style="width:100%;height:190px;display:flex;justify-content:center;align-items:flex-end"><img class="ph" alt="Cut-out photo: King Soleil sofa" src="a/cdc3dfa558babc846900b45b21db4959.png" style="object-fit:contain;object-position:50% 100%;background:none;width:288px;height:122px;transform:translate(0, -25px);box-sizing:border-box;flex:0 0 auto"></div><p class="label" style="text-align:center">King Soleil sofa</p><p class="cap" style="text-align:center">4 · 220 × 80 cm</p></div>
+<div class="cell" style="display:flex;flex-direction:column;align-items:center"><div class="pic" style="width:100%;height:190px;display:flex;justify-content:center;align-items:flex-end"><img class="ph" alt="Cut-out photo: King Soleil armchair" src="a/deaa4332631084cf2765b18d68e16aae.png" style="object-fit:contain;object-position:50% 100%;background:none;width:285px;height:121px;transform:translate(0, -18px);box-sizing:border-box;flex:0 0 auto"></div><p class="label" style="text-align:center">King Soleil armchair</p><p class="cap" style="text-align:center">8 · 86 × 76 cm</p></div>
+<div class="cell" style="display:flex;flex-direction:column;align-items:center"><div class="pic" style="width:100%;height:190px;display:flex;justify-content:center;align-items:flex-end"><img class="ph" alt="Cut-out photo: Iron bistro table" src="a/5c1d6ee50b9184300043a2fbd0616bf9.webp" style="width:440px;height:190px;object-fit:contain;object-position:50% 100%;background:none;flex:0 0 auto"></div><p class="label" style="text-align:center">Iron bistro table</p><p class="cap" style="text-align:center">10 · 60 × 60 cm, h 110</p></div>
+<div class="cell" style="display:flex;flex-direction:column;align-items:center"><div class="pic" style="width:100%;height:190px;display:flex;justify-content:center;align-items:flex-end"><img class="ph" alt="Cut-out photo: Iron round table" src="a/cf8b1a1e47862f0803ebc26a70c858da.png" style="object-fit:contain;object-position:50% 100%;background:none;width:255px;height:145px;transform:translate(0, -15px);filter:saturate(0);box-sizing:border-box;flex:0 0 auto"></div><p class="label" style="text-align:center">Iron round table</p><p class="cap" style="text-align:center">12 · 90 cm, h 75</p></div>
+<div class="cell" style="display:flex;flex-direction:column;align-items:center"><div class="pic" style="width:100%;height:190px;display:flex;justify-content:center;align-items:flex-end"><img class="ph" alt="Cut-out photo: Ivory umbrella" src="a/ab13692e326eec78af2b4884b61ad44d.png" style="width:290px;height:165px;object-fit:contain;object-position:50% 100%;background:none;flex:0 0 auto;transform:translate(0, -8px)"></div><p class="label" style="text-align:center">Ivory umbrella</p><p class="cap" style="text-align:center">8 · 300 × 400 cm</p></div>
+</div>
+<div class="foot"><p>Heja &amp; Boston · Design proposal</p><p class="pn"></p></div>
+</section>
+
+<section id="furniture-lounge" data-transition="fade">
+<div class="head"><p class="eyebrow"><span class="enum">12</span> · Furniture selection</p><h2>Dinner <i>and lounge</i></h2></div>
+<div class="grid" style="grid-template-columns:repeat(4,minmax(0,1fr));gap:36px 32px;padding-top:35px">
+<div class="cell" style="display:flex;flex-direction:column;align-items:center"><div class="pic" style="width:100%;height:190px;display:flex;justify-content:center;align-items:flex-end"><img class="ph" alt="Cut-out photo: Monet chair" src="a/9c3128ac102578e23b5d4709468f4d8e.webp" style="width:340px;height:190px;object-fit:contain;object-position:50% 100%;background:none;flex:0 0 auto"></div><p class="label" style="text-align:center">Monet chair</p><p class="cap" style="text-align:center">230 · Preludio</p></div>
+<div class="cell" style="display:flex;flex-direction:column;align-items:center"><div class="pic" style="width:100%;height:190px;display:flex;justify-content:center;align-items:flex-end"><img class="ph" alt="Cut-out photo: Crystal chandelier" src="a/70c622729dafdeab1e5362f3a0bad976.webp" style="width:340px;height:190px;object-fit:contain;object-position:50% 100%;background:none;flex:0 0 auto"></div><p class="label" style="text-align:center">Crystal chandelier</p><p class="cap" style="text-align:center">5 · between the arches</p></div>
+<div class="cell" style="display:flex;flex-direction:column;align-items:center"><div class="pic" style="width:100%;height:190px;display:flex;justify-content:center;align-items:flex-end"><img class="ph" alt="Cut-out photo: Shell velvet sofa" src="a/64e0de8b8931f8c111bdf81bc600584f.png" style="width:255px;height:140px;object-fit:contain;object-position:50% 100%;background:none;flex:0 0 auto;transform:translate(0, -12px)"></div><p class="label" style="text-align:center">Shell velvet sofa</p><p class="cap" style="text-align:center">4 · 130 × 70 cm</p></div>
+<div class="cell" style="display:flex;flex-direction:column;align-items:center"><div class="pic" style="width:100%;height:190px;display:flex;justify-content:center;align-items:flex-end"><img class="ph" alt="Cut-out photo: Shell velvet armchair" src="a/c2650100bc253844c7ca7444437148ba.png" style="width:255px;height:140px;object-fit:contain;object-position:50% 100%;background:none;flex:0 0 auto;transform:translate(0, -16px)"></div><p class="label" style="text-align:center">Shell velvet armchair</p><p class="cap" style="text-align:center">8 · beige velvet</p></div>
+<div class="cell" style="display:flex;flex-direction:column;align-items:center"><div class="pic" style="width:100%;height:190px;display:flex;justify-content:center;align-items:flex-end"><img class="ph" alt="Cut-out photo: Velvet island" src="a/34ab72ae13c0e9a49f23bb93a1784b12.png" style="object-fit:contain;object-position:50% 100%;background:none;width:209px;height:115px;transform:translate(0, -14px);box-sizing:border-box;flex:0 0 auto"></div><p class="label" style="text-align:center">Velvet island</p><p class="cap" style="text-align:center">1 · 140 cm, capitonné</p></div>
+<div class="cell" style="display:flex;flex-direction:column;align-items:center"><div class="pic" style="width:100%;height:190px;display:flex;justify-content:center;align-items:flex-end"><img class="ph" alt="Cut-out photo: Gold nesting tables" src="a/3363e4591d0d7142bc7deef0cb2047fc.png" style="object-fit:contain;object-position:50% 100%;background:none;width:192px;height:105px;transform:translate(0, -22px);box-sizing:border-box;flex:0 0 auto"></div><p class="label" style="text-align:center">Gold nesting tables</p><p class="cap" style="text-align:center">4 sets · glass top</p></div>
+<div class="cell" style="display:flex;flex-direction:column;align-items:center"><div class="pic" style="width:100%;height:190px;display:flex;justify-content:center;align-items:flex-end"><img class="ph" alt="Cut-out photo: Gold bistro table" src="a/8ad8de8b3cdfeb388def32ac2f9029bb.png" style="width:255px;height:140px;object-fit:contain;object-position:50% 100%;background:none;flex:0 0 auto"></div><p class="label" style="text-align:center">Gold bistro table</p><p class="cap" style="text-align:center">8 · mirror top, h 110</p></div>
+<div class="cell" style="display:flex;flex-direction:column;align-items:center"><div class="pic" style="width:100%;height:190px;display:flex;justify-content:center;align-items:flex-end"><img class="ph" alt="Cut-out photo: Velvet pouf" src="a/44a0af029d6a57de304af9e016189bec.png" style="object-fit:contain;object-position:50% 100%;background:none;width:209px;height:115px;transform:translate(0, -10px);box-sizing:border-box;flex:0 0 auto"></div><p class="label" style="text-align:center">Velvet pouf</p><p class="cap" style="text-align:center">16 · 45 cm</p></div>
+</div>
+<div class="foot"><p>Heja &amp; Boston · Design proposal</p><p class="pn"></p></div>
+</section>
+
+<section id="floral" data-transition="fade" style="gap:32px;background:#FFFFFF">
+<div class="head"><p class="eyebrow"><span class="enum">12</span> · Floral direction</p><h2>The <i>flowers</i></h2></div>
+<img src="a/a730a14cb5c01c04e9790e59ba8dfb7f.png" alt="Selected flowers: hydrangea, rose, orchid, amaranthus, viburnum, ammi majus and craspedia" style="width:1664px;height:290px;object-fit:cover;transform:translate(0, 77px)">
+<div class="grid" style="grid-template-columns:repeat(7,minmax(0,1fr));gap:16px">
+<p class="label" style="text-align:center;font-size:20px;translate:30px 77px">Hydrangea</p><p class="label" style="text-align:center;font-size:20px;translate:28px 77px">Rose</p><p class="label" style="text-align:center;font-size:20px;translate:10px 77px">Orchid</p><p class="label" style="text-align:center;font-size:20px;translate:20px 77px">Amaranthus</p><p class="label" style="text-align:center;font-size:20px;translate:30px 77px">Viburnum</p><p class="label" style="text-align:center;font-size:20px;text-decoration:none;translate:40px 77px">Ammi majus</p><p class="label" style="text-align:center;font-size:20px;text-decoration:none;translate:10px 77px">Craspedia</p>
+</div>
+<div class="grid" style="grid-template-columns:repeat(3,minmax(0,1fr));gap:48px;border-top:2px solid #D8D1C8;padding-top:24px;transform:translate(0, 130px)">
+<div class="cell"><p class="label">Personal</p><p class="cap">Bridal bouquet, 3 bridesmaids bouquets, 2 corsages, 9 boutonnieres, flower girl basket</p></div>
+<div class="cell"><p class="label">Ceremony</p><p class="cap">2 sets of 3 urns, aisle runner, backdrop, 60 petal cones</p></div>
+<div class="cell"><p class="label">Cocktail &amp; dinner</p><p class="cap">22 small vases, 2 bar pieces, imperial table runners, 18 round table centerpieces</p></div>
+</div>
+<div class="foot"><p>Heja &amp; Boston · Design proposal</p><p class="pn"></p></div>
+</section>
+
+<section id="lighting" data-transition="fade" class="dark">
+<img class="bleed" src="a/e65a441ee79761fd97adaeaae2aaef54.webp" alt="Aerial render of Villa Miani at night, with the façade and the dinner lit in warm light" style="object-position:51.814% 50.0%;width:992px;box-sizing:border-box" data-crop="1 51.814% 50%">
+<div class="col">
+<div class="head"><p class="eyebrow" style="color:#C9B27C"><span class="enum">12</span> · Lighting direction</p><h2 style="color:#FBFAF8">The villa <i>at night</i></h2></div>
+<p style="font-size:26px;color:#FBFAF8;translate:0 161px">After sunset the light comes from the villa itself and from the tables, warm and low.</p>
+<ul class="list" style="color:#FBFAF8;translate:0 161px">
+<li>Architectural lighting of the villa</li>
+<li>5 crystal imperial chandeliers under the patio porches</li>
+<li>Tall candelabras on 9 round tables</li>
+<li>Dancing lights outside and inside</li>
+<li>Sparklers for the cake cutting and the first dance</li>
+</ul>
+</div>
+<div class="foot half light"><p>Heja &amp; Boston · Design proposal</p><p class="pn"></p></div>
+</section>
+
+<section id="signature" data-transition="fade" class="ivory">
+<div class="head"><p class="eyebrow"><span class="enum">13</span> · Signature design elements</p><h2>Signature <i>elements</i></h2></div>
+<div class="grid" style="grid-template-columns:repeat(4,minmax(0,1fr));gap:32px">
+<div class="cell"><img class="ph" alt="Sketch: Stage &amp; catwalk" style="object-position:51.402% 73.648%;width:392px;height:300px;transform:translate(0, 108px)" src="a/05626a67f7ffbc93c810ad809dbf241c.webp" data-crop="1.2459 51.402% 73.648%"><h3 style="transform:translate(0, 108px)">Stage &amp; catwalk</h3><p class="cap" style="transform:translate(0, 108px)">Secret Garden, ceremony</p><p class="cap" style="transform:translate(0, 144px)">Size and materials:<br><span class="tbd">[to be defined]</span></p></div>
+<div class="cell"><img class="ph" alt="Sketch: Floral urns on columns" style="object-position:0.0% 0.0%;width:392px;height:300px;transform:translate(0, 108px)" src="a/ed63788fe6232fa7707f5a97596020cc.webp" data-crop="1.577 0% 0%"><h3 style="transform:translate(0, 108px)">Floral urns on columns</h3><p class="cap" style="transform:translate(0, 108px)">Aisle entrance, ceremony</p><p class="cap" style="transform:translate(0, 144px)">Size and materials:<br><span class="tbd">[to be defined]</span></p></div>
+<div class="cell"><img class="ph" alt="Sketch: Crystal chandeliers" style="object-position:44.038% 0.0%;width:392px;height:300px;transform:translate(0, 108px)" src="a/bd45492cd29aa36dcbf500d235c02be8.webp" data-crop="1.6288 44.038% 0%"><h3 style="transform:translate(0, 108px)">Crystal chandeliers</h3><p class="cap" style="transform:translate(0, 108px)">Patio porches</p><p class="cap" style="transform:translate(0, 144px)">Size and materials:<br><span class="tbd">[to be defined]</span></p></div>
+<div class="cell"><img class="ph" alt="Sketch: Monogram dance floor" style="object-position:66.565% 100.0%;width:392px;height:300px;transform:translate(0, 108px)" src="a/85e4dd3d705667069336f2583a342ea2.webp" data-crop="1.5968 66.565% 100%"><h3 style="transform:translate(0, 108px)">Monogram dance floor</h3><p class="cap" style="transform:translate(0, 108px)">In front of the villa, dinner</p><p class="cap" style="transform:translate(0, 144px)">Size and materials:<br><span class="tbd">[to be defined]</span></p></div>
+</div>
+<div class="foot"><p>Heja &amp; Boston · Design proposal</p><p class="pn"></p></div>
+</section>
+
+<section id="ch5" class="chapter" data-transition="fade">
+<img src="a/5ff69b6bfe5eadef8aadfade77adcd73.webp" alt="Aerial render of Villa Miani gardens with the ceremony and cocktail set up" style="position:absolute;left:0;top:0;width:1920px;height:1080px;object-fit:cover">
+<div style="position:absolute;left:0;top:0;width:1920px;height:1080px;background:#1F1F1D;opacity:0.45"></div>
+<div class="ctext">
+<p class="num">Chapter V</p>
+<h2 data-fit="grow" style="font-size:85px;font-style:normal;line-height:1.15;text-transform:none">The <i>result</i></h2>
+<div class="line"></div>
+<p class="sub">3D views, plans and approvals</p>
+</div>
+</section>
+
+<section id="film-site" data-transition="fade" style="padding:0;background:#1F1F1D">
+<video class="full" style="object-fit:cover" src="a/c218d731c145deb02bc1c43db532f942.mp4" poster="a/68fd5e8d5dc8529151935a05a0ffb382.jpg" aria-label="Film of the site plan becoming Villa Miani and its gardens, with the ceremony set up" muted playsinline webkit-playsinline disablepictureinpicture disableremoteplayback preload="auto"></video>
+<img class="full vposter" src="a/68fd5e8d5dc8529151935a05a0ffb382.jpg" alt="" aria-hidden="true">
+<div class="shade"></div>
+<div class="overtext"><p class="eyebrow"><span class="enum">14</span> · 3D visualization</p><h2>From plan <i>to villa</i></h2></div>
+<div class="foot light"><p>Heja &amp; Boston · Design proposal</p><p class="pn"></p></div>
+</section>
+
+<section id="view-ceremony-villa" data-transition="fade" style="padding:0;background:#1F1F1D">
+<img class="full" src="a/72682d90ad9111c4d3f8e3e0c4eb6ebb.jpg" alt="Aerial render of Villa Miani with the ceremony and the cocktail in the gardens">
+<div class="shade"></div>
+<div class="overtext"><p class="eyebrow"><span class="enum">14</span> · 3D visualization</p><h2>The villa &amp; <i>gardens</i></h2></div>
+<div class="foot light"><p>Heja &amp; Boston · Design proposal</p><p class="pn"></p></div>
+</section>
+
+<section id="view-ceremony-rome" data-transition="fade" style="padding:0;background:#1F1F1D">
+<img class="full" src="a/576c263b03c8a52d7142772caed5a5d6.jpg" alt="Render of the ceremony in the Secret Garden with Rome behind">
+<div class="shade"></div>
+<div class="overtext"><p class="eyebrow"><span class="enum">14</span> · 3D visualization</p><h2>The ceremony, <i>facing Rome</i></h2></div>
+<div class="foot light"><p>Heja &amp; Boston · Design proposal</p><p class="pn"></p></div>
+</section>
+
+<section id="film-ceremony" data-transition="fade" style="padding:0;background:#1F1F1D">
+<video class="full" style="object-fit:cover" src="a/bd67825a6878523d5cfed23503875fff.mp4" poster="a/74e9c9bbacc1e2182e4e3f354b272385.jpg" aria-label="Film of the ceremony from the white model to the final render, with Rome behind" muted playsinline webkit-playsinline disablepictureinpicture disableremoteplayback preload="auto"></video>
+<img class="full vposter" src="a/74e9c9bbacc1e2182e4e3f354b272385.jpg" alt="" aria-hidden="true">
+<div class="shade"></div>
+<div class="overtext"><p class="eyebrow"><span class="enum">14</span> · 3D visualization</p><h2>The ceremony, <i>from model to render</i></h2></div>
+<div class="foot light"><p>Heja &amp; Boston · Design proposal</p><p class="pn"></p></div>
+</section>
+
+<section id="view-ceremony-top" data-transition="fade" style="padding:0;background:#1F1F1D">
+<img class="full" src="a/d36d31af0bc3ee0a07ea644db67a3ccf.jpg" alt="Top view render of the ceremony chairs and the floral aisle">
+<div class="shade" style="background:linear-gradient(0deg, #1f1f1dd1 8%, #1f1f1d73 45%, #1f1f1d00 100%)"></div>
+<div class="overtext"><p class="eyebrow"><span class="enum">14</span> · 3D visualization</p><h2>The ceremony, <i>from above</i></h2></div>
+<div class="foot light"><p>Heja &amp; Boston · Design proposal</p><p class="pn"></p></div>
+</section>
+
+<section id="view-ceremony-aisle" data-transition="fade" style="padding:0;background:#1F1F1D">
+<img class="full" src="a/98484b352435b34fb22d3cb940363fe0.jpg" alt="Render of the aisle entrance with floral urns on stone columns">
+<div class="shade"></div>
+<div class="overtext"><p class="eyebrow"><span class="enum">14</span> · 3D visualization</p><h2>The <i>aisle</i></h2></div>
+<div class="foot light"><p>Heja &amp; Boston · Design proposal</p><p class="pn"></p></div>
+</section>
+
+<section id="view-cocktail" data-transition="fade" style="padding:0;background:#1F1F1D">
+<img class="full" src="a/3368f0f3cdaa7aecf1c5852c639eb97c.jpg" alt="Render of the cocktail area around the fountain, next to the ceremony">
+<div class="shade"></div>
+<div class="overtext"><p class="eyebrow"><span class="enum">14</span> · 3D visualization</p><h2>The cocktail, <i>Italian Garden</i></h2></div>
+<div class="foot light"><p>Heja &amp; Boston · Design proposal</p><p class="pn"></p></div>
+</section>
+
+<section id="view-dinner-front" data-transition="fade" style="padding:0;background:#1F1F1D">
+<img class="full" src="a/252f84075892af3688b1b514d0162f59.jpg" alt="Render of the dinner in front of the villa, by day">
+<div class="shade"></div>
+<div class="overtext"><p class="eyebrow"><span class="enum">14</span> · 3D visualization</p><h2>The dinner, <i>by day</i></h2></div>
+<div class="foot light"><p>Heja &amp; Boston · Design proposal</p><p class="pn"></p></div>
+</section>
+
+<section id="view-dinner-side" data-transition="fade" style="padding:0;background:#1F1F1D">
+<img class="full" src="a/c3ddb53ee4a72aa59d40e788d9df0dee.jpg" alt="Render of the dinner and dance floor seen from the side, by day">
+<div class="shade"></div>
+<div class="overtext"><p class="eyebrow"><span class="enum">14</span> · 3D visualization</p><h2>The dinner, <i>side view</i></h2></div>
+<div class="foot light"><p>Heja &amp; Boston · Design proposal</p><p class="pn"></p></div>
+</section>
+
+<section id="view-dinner-aerial" data-transition="fade" style="padding:0;background:#1F1F1D">
+<img class="full" src="a/672b327a1b174e715256324d4de18160.jpg" alt="Aerial render of the dinner in front of the villa, by day">
+<div class="shade"></div>
+<div class="overtext"><p class="eyebrow"><span class="enum">14</span> · 3D visualization</p><h2>The dinner, <i>aerial view</i></h2></div>
+<div class="foot light"><p>Heja &amp; Boston · Design proposal</p><p class="pn"></p></div>
+</section>
+
+<section id="view-dinner-top" data-transition="fade" style="padding:0;background:#1F1F1D">
+<img style="object-position:50.0% 100.0%;" class="full" src="a/b0a5acd42fb73cd2bc371e71f71a0670.jpg" alt="Top view render of the dinner tables and the dance floor" data-crop="1 50% 100%">
+<div class="shade" style="background:linear-gradient(0deg, #1f1f1dd1 8%, #1f1f1d73 45%, #1f1f1d00 100%)"></div>
+<div class="overtext"><p class="eyebrow"><span class="enum">14</span> · 3D visualization</p><h2>The dinner, <i>top view</i></h2></div>
+<div class="foot light"><p>Heja &amp; Boston · Design proposal</p><p class="pn"></p></div>
+</section>
+
+<section id="film-daynight" data-transition="fade" style="padding:0;background:#1F1F1D">
+<video class="full" style="object-fit:cover" src="a/049a1d2b73e05680245e8d732774639a.mp4" poster="a/40fa8e7f698678c1bb55ae52c6dfa53e.jpg" aria-label="Film of the dinner plan becoming the courtyard by day, then at night" muted playsinline webkit-playsinline disablepictureinpicture disableremoteplayback preload="auto"></video>
+<img class="full vposter" src="a/40fa8e7f698678c1bb55ae52c6dfa53e.jpg" alt="" aria-hidden="true">
+<div class="shade"></div>
+<div class="overtext"><p class="eyebrow"><span class="enum">14</span> · 3D visualization</p><h2>From day <i>to night</i></h2></div>
+<div class="foot light"><p>Heja &amp; Boston · Design proposal</p><p class="pn"></p></div>
+</section>
+
+<section id="view-night-front" data-transition="fade" style="padding:0;background:#1F1F1D">
+<img class="full" src="a/9bdddfbcb14e09ccab572b651cb7985d.jpg" alt="Render of the dinner in front of the lit villa at night">
+<div class="shade"></div>
+<div class="overtext"><p class="eyebrow"><span class="enum">14</span> · 3D visualization</p><h2>The dinner, <i>at night</i></h2></div>
+<div class="foot light"><p>Heja &amp; Boston · Design proposal</p><p class="pn"></p></div>
+</section>
+
+<section id="view-night-side" data-transition="fade" style="padding:0;background:#1F1F1D">
+<img class="full" src="a/89b1b7dca90ac942c90196e24bca2794.jpg" alt="Render of the dinner and dance floor at night, with St Peter's behind">
+<div class="shade"></div>
+<div class="overtext"><p class="eyebrow"><span class="enum">14</span> · 3D visualization</p><h2>The terrace, <i>at night</i></h2></div>
+<div class="foot light"><p>Heja &amp; Boston · Design proposal</p><p class="pn"></p></div>
+</section>
+
+<section id="view-night-aerial" data-transition="fade" style="padding:0;background:#1F1F1D">
+<img class="full" src="a/5e9111fb156233d37eed9a031e27517f.jpg" alt="Aerial render of the lit villa and the dinner at night">
+<div class="shade"></div>
+<div class="overtext"><p class="eyebrow"><span class="enum">14</span> · 3D visualization</p><h2>The villa, <i>at night</i></h2></div>
+<div class="foot light"><p>Heja &amp; Boston · Design proposal</p><p class="pn"></p></div>
+</section>
+
+<section id="view-night-top" data-transition="fade" style="padding:0;background:#1F1F1D">
+<img style="object-position:100.0% 40.811%;" class="full" src="a/f7bbbb6288e94d9c0c9ad1206a267243.jpg" alt="Top view render of the dinner tables and the dance floor at night" data-crop="1.0502 100% 40.811%">
+<div class="shade" style="background:linear-gradient(0deg, #1f1f1dd1 8%, #1f1f1d73 45%, #1f1f1d00 100%)"></div>
+<div class="overtext"><p class="eyebrow"><span class="enum">14</span> · 3D visualization</p><h2>The dancefloor, <i>top view at night</i></h2></div>
+<div class="foot light"><p>Heja &amp; Boston · Design proposal</p><p class="pn"></p></div>
+</section>
+
+<section id="plans" data-transition="fade" style="background:#FFFFFF">
+<div class="head"><p class="eyebrow"><span class="enum">14</span> · Spatial plans</p><h2 style="width:621px;box-sizing:border-box">Ceremony<br>&amp; <i>cocktail</i></h2></div>
+<div class="foot"><p>Heja &amp; Boston · Design proposal</p><p class="pn"></p></div>
+<img src="a/c749a77575b3db8bbe574763f9838dcd.webp" id="780a6922" data-crop="1.1716 58.831% 49.62%" style="object-position:58.831% 49.62%;animation-name:bf-fade !important;transform-origin:58.831% 49.62%;transform:scale(1.1716);clip-path:inset(7.268% 6.030% 7.379% 8.617%);position:absolute;top:136px;right:127px;width:1281px;height:769px;filter:contrast(1);box-sizing:border-box">
+<img src="a/c749a77575b3db8bbe574763f9838dcd.webp" id="d952a166" data-crop="1.1716 58.831% 49.62%" style="object-position:58.831% 49.62%;animation-name:bf-fade !important;transform-origin:58.831% 49.62%;transform:scale(1.1716);clip-path:inset(7.268% 6.030% 7.379% 8.617%);position:absolute;width:1281px;height:769px;filter:contrast(1);box-sizing:border-box;top:136px;right:128px">
+</section>
+
+<section id="plan-dinner" data-transition="fade" style="background:#FFFFFF">
+<div class="head"><p class="eyebrow"><span class="enum">14</span> · Spatial plans</p><h2>The <i>dinner</i></h2></div>
+<div class="foot"><p>Heja &amp; Boston · Design proposal</p><p class="pn"></p></div>
+<img src="a/ed0b173bfbed62cf1a3ab11a3ad6c394.webp" id="30e7041d" data-crop="1.0789 53.907% 46.023%" style="object-position:53.907% 46.023%;animation-name:bf-fade !important;transform-origin:53.907% 46.023%;transform:scale(1.0789);clip-path:inset(3.366% 3.371% 3.947% 3.942%);position:absolute; top:122px; right:125px; width:1244.15px; height:779.77px">
+</section>
+
+<section id="approvals" data-transition="fade">
+<div class="head"><p class="eyebrow"><span class="enum">15</span> · Final design overview &amp; approvals</p><h2>Final <i>overview</i></h2></div>
+<table style="transform:translate(0, 55px)">
+<tr class="thead" style="background:#d8d1c8"><th style="width:44%;color:#ffffff">Element</th><th style="width:34%;color:#ffffff">Area</th><th style="width:22%;color:#ffffff">Status</th></tr>
+<tr><td>Stage, catwalk and floral urns</td><td>Ceremony, Secret Garden</td><td class="tbd">[to be defined]</td></tr>
+<tr><td>Lounge islands and umbrellas</td><td>Cocktail, Italian Garden</td><td class="tbd">[to be defined]</td></tr>
+<tr><td>Crystal chandeliers</td><td>Patio porches</td><td class="tbd">[to be defined]</td></tr>
+<tr><td>Tables, linens and mise en place</td><td>Dinner, in front of the villa</td><td class="tbd">[to be defined]</td></tr>
+<tr><td>Centerpieces and candelabras</td><td>Dinner, in front of the villa</td><td class="tbd">[to be defined]</td></tr>
+<tr><td>Monogram dance floor</td><td>Dinner and party</td><td class="tbd">[to be defined]</td></tr>
+<tr><td>Stationery collection</td><td>All areas</td><td class="tbd">[to be defined]</td></tr>
+<tr><td>Guest touchpoints</td><td>Welcome and ceremony</td><td class="tbd">[to be defined]</td></tr>
+</table>
+<p class="cap" style="transform:translate(0, 55px)">Status: included, optional, to be confirmed or budget dependent. Version 1 · <span class="tbd">[date to be defined]</span> · Approval: Heja &amp; Boston, Blooming Eventi.</p>
+<div class="foot"><p>Heja &amp; Boston · Design proposal</p><p class="pn"></p></div>
+</section>
+
+<section id="close" style="padding:0;background:#1F1F1D">
+<video class="full" style="object-fit:cover" src="a/0da41075928431e4ae11be7f886339a8.mp4" poster="a/bc713ddb6810f1f75c75879f0c140655.jpg" aria-label="Aerial film of the dinner in the courtyard of Villa Miani at night" muted playsinline webkit-playsinline disablepictureinpicture disableremoteplayback preload="auto"></video>
+<img class="full vposter" src="a/bc713ddb6810f1f75c75879f0c140655.jpg" alt="" aria-hidden="true">
+<div class="close-veil" style="position:absolute;left:0;top:0;width:1920px;height:1080px;background:rgba(31,31,29,0.1)"></div>
+<img class="close-white" src="a/9c770732041782301794193c37df18bc.png" alt="Blooming Eventi logo" style="position:absolute;left:485px;top:454px;width:939px;height:161px;object-fit:fill">
+<div class="close-ivory" style="position:absolute;left:0;top:0;width:1920px;height:1080px;background:#F7F3EE;box-sizing:border-box">
+<img src="a/f378093dcdd1ce8c1fda121d9bd99e21.png" alt="Blooming Eventi logo" style="position:absolute;left:510px;top:465px;width:900px;height:150px;object-fit:contain">
+</div>
+</section>
+
+</div>
+<div id="ui"><button id="prev" aria-label="Previous slide">&#8592;</button><span id="count"></span><button id="next" aria-label="Next slide">&#8594;</button><button id="fs" aria-label="Full screen">&#x26F6;</button></div>
+<script>
+const S=[...document.querySelectorAll('#stage>section')],st=document.getElementById('stage');let i=0;
+S.forEach((s,k)=>s.querySelectorAll('.pn').forEach(p=>p.dataset.n=String(k+1).padStart(2,'0')));
+function fit(){const k=Math.min(innerWidth/1920,innerHeight/1080);st.style.transform=`translate(-50%,-50%) scale(${k})`}
+addEventListener('resize',fit);fit();
+function go(n,first){n=Math.max(0,Math.min(S.length-1,n));
+ S.forEach(s=>{s.classList.remove('on','fadein');s.querySelectorAll('video').forEach(v=>v.pause())});
+ const s=S[n];void s.offsetWidth;s.classList.add('on');if(!first)s.classList.add('fadein');
+ s.querySelectorAll('video').forEach(v=>{const p=v.nextElementSibling&&v.nextElementSibling.classList.contains('vposter')?v.nextElementSibling:null;if(p)p.classList.remove('gone');v.pause();v.currentTime=0;const show=()=>{if(p)p.classList.add('gone')};v.addEventListener('playing',show,{once:true});v.addEventListener('timeupdate',function t(){if(v.currentTime>0){show();v.removeEventListener('timeupdate',t)}});v.play().catch(()=>{const go=()=>{v.play().catch(()=>{})};window.addEventListener('pointerdown',go,{once:true});window.addEventListener('keydown',go,{once:true})})});
+ i=n;document.getElementById('count').textContent=String(n+1).padStart(2,'0')+' / '+S.length;
+ document.getElementById('bar').style.width=((n+1)/S.length*100)+'%';history.replaceState(null,'','#'+(n+1));}
+addEventListener('keydown',e=>{if(['ArrowRight','ArrowDown',' ','PageDown','Enter'].includes(e.key)){e.preventDefault();go(i+1)}
+ else if(['ArrowLeft','ArrowUp','PageUp','Backspace'].includes(e.key)){e.preventDefault();go(i-1)}
+ else if(e.key==='Home')go(0);else if(e.key==='End')go(S.length-1);else if(e.key==='f')fs()});
+document.getElementById('next').onclick=e=>{e.stopPropagation();go(i+1)};
+document.getElementById('prev').onclick=e=>{e.stopPropagation();go(i-1)};
+function fs(){document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen().catch(()=>{})}
+document.getElementById('fs').onclick=e=>{e.stopPropagation();fs()};
+document.addEventListener('click',e=>{if(e.target.closest('#ui'))return;go(e.clientX>innerWidth*0.33?i+1:i-1)});
+let tx=null;addEventListener('touchstart',e=>{tx=e.touches[0].clientX},{passive:true});
+addEventListener('touchend',e=>{if(tx===null)return;const dx=e.changedTouches[0].clientX-tx;if(Math.abs(dx)>40)go(dx<0?i+1:i-1);tx=null});
+const ui=document.getElementById('ui');let t;addEventListener('mousemove',()=>{ui.classList.add('show');clearTimeout(t);t=setTimeout(()=>ui.classList.remove('show'),2000)});
+go((parseInt(location.hash.slice(1))||1)-1,true);
+</script>
+</body></html>
