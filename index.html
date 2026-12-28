@@ -557,6 +557,8 @@ section:not(#close) div:has(> img) > p{animation:bf-rise 1000ms cubic-bezier(.2,
 /* cropped photos: same reveal, done with a mask because the crop already uses clip-path */
 @keyframes bf-veil-m{from{-webkit-mask-position:0 0;mask-position:0 0;-webkit-mask-size:100% var(--ct);mask-size:100% var(--ct)}to{-webkit-mask-position:0 0;mask-position:0 0;-webkit-mask-size:100% calc(100% - var(--cb));mask-size:100% calc(100% - var(--cb))}}
 @keyframes bf-side-m{from{-webkit-mask-position:100% 0;mask-position:100% 0;-webkit-mask-size:var(--cr) 100%;mask-size:var(--cr) 100%}to{-webkit-mask-position:100% 0;mask-position:100% 0;-webkit-mask-size:calc(100% - var(--cl)) 100%;mask-size:calc(100% - var(--cl)) 100%}}
+/* slide 4: half-page photo opens like the other half-page photos */
+#vision > img.full{animation:bf-side 1400ms cubic-bezier(.65,0,.35,1) 100ms both !important}
 </style></head>
 <body>
 <div id="bar"></div>
