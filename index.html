@@ -5,6 +5,8 @@
 <title>Heja &amp; Boston · Design Proposal · Blooming Eventi</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Great+Vibes&amp;display=swap"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Pinyon+Script&amp;display=swap"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400&amp;display=swap"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300&amp;display=swap">
 <style>
+html,body,#stage,#stage *{-webkit-text-size-adjust:100% !important;text-size-adjust:100% !important}
+
 @font-face{font-family:'Zodiak';src:url(a/afb3f047d132514e554df3a40dcc37c9.woff2) format('woff2');font-weight:300;font-style:normal;font-display:block}
 @font-face{font-family:'Zodiak';src:url(a/82419734c5a515a0047a90758b3a7db0.woff2) format('woff2');font-weight:300;font-style:italic;font-display:block}
 @font-face{font-family:'Zodiak';src:url(a/742fb5bf82c1290df0e0cd58199e030c.woff2) format('woff2');font-weight:400;font-style:normal;font-display:block}
@@ -559,6 +561,22 @@ section:not(#close) div:has(> img) > p{animation:bf-rise 1000ms cubic-bezier(.2,
 @keyframes bf-side-m{from{-webkit-mask-position:100% 0;mask-position:100% 0;-webkit-mask-size:var(--cr) 100%;mask-size:var(--cr) 100%}to{-webkit-mask-position:100% 0;mask-position:100% 0;-webkit-mask-size:calc(100% - var(--cl)) 100%;mask-size:calc(100% - var(--cl)) 100%}}
 /* slide 4: half-page photo opens like the other half-page photos */
 #vision > img.full{animation:bf-side 1400ms cubic-bezier(.65,0,.35,1) 100ms both !important}
+
+#stage p,#stage h1,#stage h2,#stage h3,#stage li{white-space:nowrap !important}
+html,body{position:fixed;inset:0;width:100%;overscroll-behavior:none;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+#ui button{flex:none;padding:0}
+body.touch #ui{height:auto;bottom:calc(20px + env(safe-area-inset-bottom));gap:22px;font-size:15px}
+body.touch #ui button{width:50px;height:50px;font-size:19px}
+body.touch.port:not(.rot) #ui,body.touch.land #ui{opacity:1}
+body.touch.land #ui{top:0;bottom:0;height:auto;justify-content:space-between;padding:0 max(14px,env(safe-area-inset-right)) 0 max(14px,env(safe-area-inset-left));pointer-events:none}
+body.touch.land #ui button{pointer-events:auto;width:44px;height:44px}
+body.touch.land #count,body.touch.land #fs{display:none}
+body.rot #ui{left:0;right:auto;top:0;bottom:auto;width:var(--h);height:70px;transform-origin:0 0;transform:translateX(70px) rotate(90deg)}
+body.rot #ui:not(.show){pointer-events:none}
+body.rot #bar{display:none}
+body.touch.rot #ui:not(.show){opacity:0}
+body.rot #count{background:rgba(31,31,29,.55);padding:10px 14px;border-radius:20px}
+body.rot #ui button{background:rgba(31,31,29,.75)}
 </style></head>
 <body>
 <div id="bar"></div>
@@ -605,7 +623,7 @@ section:not(#close) div:has(> img) > p{animation:bf-rise 1000ms cubic-bezier(.2,
 <section id="vision" data-transition="fade">
 <div class="col">
 <div class="head"><p class="eyebrow"><span class="enum">02</span> · The creative vision</p><h2>The Golden <i>Garden</i></h2></div>
-<p style="line-height:1.5;font-size:20px;translate:0 141px" data-fit="grow">Villa Miani sits on a hill above Rome, with gardens that look over the whole city. Our idea follows the light of the day. In the afternoon the garden is soft and fresh: white and blush flowers, antique linen, light iron furniture. After sunset the villa turns gold. Crystal chandeliers, tall candelabras and the lit façade warm every table. Two families and two cultures meet in one celebration, from the zaffa at dinner to the first dance under the sky of Rome.</p>
+<p style="line-height:1.5;font-size:20px;translate:0 141px" data-fit="grow">Villa Miani sits on a hill above Rome, with gardens that look over the whole city. Our idea follows the<br>light of the day. In the afternoon the garden is soft and fresh: white and blush flowers, antique linen,<br>light iron furniture. After sunset the villa turns gold. Crystal chandeliers, tall candelabras and the lit<br>façade warm every table. Two families and two cultures meet in one celebration, from the zaffa at<br>dinner to the first dance under the sky of Rome.</p>
 <div class="keys"><p class="key" style="color:#ffffff;background:#d8d1c8;transform:translate(0, 181px)">Timeless</p><p class="key" style="color:#ffffff;background:#d8d1c8;transform:translate(0, 181px)">Romantic</p><p class="key" style="color:#ffffff;background:#d8d1c8;transform:translate(0, 181px)">Luminous</p><p class="key" style="color:#ffffff;background:#d8d1c8;transform:translate(-358px, 259px)">Roman</p><p class="key" style="color:#ffffff;background:#d8d1c8;transform:translate(0, 181px)">Festive</p></div>
 </div>
 <div class="foot half" id="e2-6lh7op"><p>Heja &amp; Boston · Design proposal</p><p class="pn"></p></div>
@@ -691,7 +709,7 @@ section:not(#close) div:has(> img) > p{animation:bf-rise 1000ms cubic-bezier(.2,
 </div>
 <div style="position:absolute;width:642px;display:flex;align-items:center;gap:32px;top:310px;left:200px">
 <img src="a/e7d7a841624a71a63d55c135aab6ff11.png" alt="Heja &amp; Boston crest: H&amp;B monogram in an antique gold shield with engraved roses" style="width:330px;height:330px;flex:0 0 auto;object-fit:contain">
-<div style="display:flex;flex-direction:column;gap:12px"><p class="label"><span style="color:#A08B58">01</span> · Variant one</p><p class="cap" style="white-space:normal">The crest. Main logo for the invitation, save the date, programme, menu, signage, welcome bags,wax seals, stickers, place cards and petal cones and gift packaging.</p></div>
+<div style="display:flex;flex-direction:column;gap:12px"><p class="label"><span style="color:#A08B58">01</span> · Variant one</p><p class="cap" style="white-space:normal">The crest. Main logo for the<br>invitation, save the date,<br>programme, menu, signage,<br>welcome bags,wax seals,<br>stickers, place cards and petal<br>cones and gift packaging.</p></div>
 </div>
 <div style="position:absolute;width:642px;display:flex;align-items:center;gap:32px;bottom:129px;left:200px">
 <img src="a/7cca7add0fb3d1af6385679e759ba6ee.png" id="9a181822" style="width:330px;height:330px;flex:0 0 auto;object-fit:contain">
@@ -704,9 +722,9 @@ section:not(#close) div:has(> img) > p{animation:bf-rise 1000ms cubic-bezier(.2,
 <div class="head"><p class="eyebrow"><span class="enum">06</span> · Bespoke stationery collection</p><h2>Before <i>the day</i></h2></div>
 <div class="grid" style="grid-template-columns:repeat(4,minmax(0,1fr));gap:32px">
 <div class="cell"><img class="ph" alt="Save the date" style="width:392px;height:420px;object-fit:cover;transform:translate(0, 77px)" src="a/79f21f20335a44e2598709f3a34ba7c6.webp"><p class="label" style="transform:translate(0, 77px)">Save the date</p><p class="cap" style="transform:translate(0, 77px)">First news to the guests, sent months before</p></div>
-<div class="cell"><img class="ph" alt="Invitation suite" style="width:392px;height:420px;object-fit:cover;transform:translate(0, 77px)" src="a/c38535cdce5c8057e9e01c2c395a05f4.webp"><p class="label" style="transform:translate(0, 77px)">Invitation</p><p class="cap" style="transform:translate(0, 77px)">Main card with the H&amp;B crest and the wedding details</p></div>
-<div class="cell"><img class="ph" alt="RSVP and wedding website" style="width:392px;height:420px;object-fit:cover;transform:translate(0, 77px)" src="a/d6aeabdf08572a92a800033ae8fa03aa.webp"><p class="label" style="transform:translate(0, 77px)">RSVP &amp; website</p><p class="cap" style="transform:translate(0, 77px)">Reply card or online RSVP on the wedding website</p></div>
-<div class="cell"><img class="ph" alt="Envelopes and print finishes" style="width:392px;height:420px;object-fit:cover;transform:translate(0, 77px)" src="a/0f13c4a944101147b75eda25a4b13252.webp"><p class="label" style="transform:translate(0, 77px)">Envelopes &amp; finishes</p><p class="cap" style="transform:translate(0, 77px)">Lined envelopes, wax seal, ribbon and print finishes</p></div>
+<div class="cell"><img class="ph" alt="Invitation suite" style="width:392px;height:420px;object-fit:cover;transform:translate(0, 77px)" src="a/c38535cdce5c8057e9e01c2c395a05f4.webp"><p class="label" style="transform:translate(0, 77px)">Invitation</p><p class="cap" style="transform:translate(0, 77px)">Main card with the H&amp;B crest and the wedding<br>details</p></div>
+<div class="cell"><img class="ph" alt="RSVP and wedding website" style="width:392px;height:420px;object-fit:cover;transform:translate(0, 77px)" src="a/d6aeabdf08572a92a800033ae8fa03aa.webp"><p class="label" style="transform:translate(0, 77px)">RSVP &amp; website</p><p class="cap" style="transform:translate(0, 77px)">Reply card or online RSVP on the wedding<br>website</p></div>
+<div class="cell"><img class="ph" alt="Envelopes and print finishes" style="width:392px;height:420px;object-fit:cover;transform:translate(0, 77px)" src="a/0f13c4a944101147b75eda25a4b13252.webp"><p class="label" style="transform:translate(0, 77px)">Envelopes &amp; finishes</p><p class="cap" style="transform:translate(0, 77px)">Lined envelopes, wax seal, ribbon and print<br>finishes</p></div>
 </div>
 <div class="foot"><p>Heja &amp; Boston · Design proposal</p><p class="pn"></p></div>
 </section>
@@ -783,7 +801,7 @@ section:not(#close) div:has(> img) > p{animation:bf-rise 1000ms cubic-bezier(.2,
 <img class="bleed" src="a/753bc4bfbf6fce3647be88a35a6baa3d.webp" alt="Render of the ceremony aisle in the Secret Garden, with floral urns on columns at the entrance" data-crop="1 13.593% 50%" style="object-position:13.593% 50.0%;width:984px;box-sizing:border-box">
 <div class="col">
 <div class="head"><p class="eyebrow"><span class="enum">09</span> · Ceremony design</p><h2>The Secret <i>Garden</i></h2></div>
-<p style="font-size:26px;translate:0 148px">A white aisle opens between two pairs of stone columns, each with a tall urn of white and blush flowers. Rome is the backdrop.</p>
+<p style="font-size:26px;translate:0 148px">A white aisle opens between two pairs of stone columns, each with a tall urn of<br>white and blush flowers. Rome is the backdrop.</p>
 <ul class="list" style="translate:0 148px">
 <li>Ceremony stage and catwalk</li>
 <li>230 Liberty chairs</li>
@@ -936,9 +954,9 @@ section:not(#close) div:has(> img) > p{animation:bf-rise 1000ms cubic-bezier(.2,
 <p class="label" style="text-align:center;font-size:20px;translate:30px 77px">Hydrangea</p><p class="label" style="text-align:center;font-size:20px;translate:28px 77px">Rose</p><p class="label" style="text-align:center;font-size:20px;translate:10px 77px">Orchid</p><p class="label" style="text-align:center;font-size:20px;translate:20px 77px">Amaranthus</p><p class="label" style="text-align:center;font-size:20px;translate:30px 77px">Viburnum</p><p class="label" style="text-align:center;font-size:20px;text-decoration:none;translate:40px 77px">Ammi majus</p><p class="label" style="text-align:center;font-size:20px;text-decoration:none;translate:10px 77px">Craspedia</p>
 </div>
 <div class="grid" style="grid-template-columns:repeat(3,minmax(0,1fr));gap:48px;border-top:2px solid #D8D1C8;padding-top:24px;transform:translate(0, 130px)">
-<div class="cell"><p class="label">Personal</p><p class="cap">Bridal bouquet, 3 bridesmaids bouquets, 2 corsages, 9 boutonnieres, flower girl basket</p></div>
+<div class="cell"><p class="label">Personal</p><p class="cap">Bridal bouquet, 3 bridesmaids bouquets, 2 corsages, 9<br>boutonnieres, flower girl basket</p></div>
 <div class="cell"><p class="label">Ceremony</p><p class="cap">2 sets of 3 urns, aisle runner, backdrop, 60 petal cones</p></div>
-<div class="cell"><p class="label">Cocktail &amp; dinner</p><p class="cap">22 small vases, 2 bar pieces, imperial table runners, 18 round table centerpieces</p></div>
+<div class="cell"><p class="label">Cocktail &amp; dinner</p><p class="cap">22 small vases, 2 bar pieces, imperial table runners, 18 round<br>table centerpieces</p></div>
 </div>
 <div class="foot"><p>Heja &amp; Boston · Design proposal</p><p class="pn"></p></div>
 </section>
@@ -947,7 +965,7 @@ section:not(#close) div:has(> img) > p{animation:bf-rise 1000ms cubic-bezier(.2,
 <img class="bleed" src="a/e65a441ee79761fd97adaeaae2aaef54.webp" alt="Aerial render of Villa Miani at night, with the façade and the dinner lit in warm light" style="object-position:51.814% 50.0%;width:992px;box-sizing:border-box" data-crop="1 51.814% 50%">
 <div class="col">
 <div class="head"><p class="eyebrow" style="color:#C9B27C"><span class="enum">12</span> · Lighting direction</p><h2 style="color:#FBFAF8">The villa <i>at night</i></h2></div>
-<p style="font-size:26px;color:#FBFAF8;translate:0 161px">After sunset the light comes from the villa itself and from the tables, warm and low.</p>
+<p style="font-size:26px;color:#FBFAF8;translate:0 161px">After sunset the light comes from the villa itself and from the tables, warm and<br>low.</p>
 <ul class="list" style="color:#FBFAF8;translate:0 161px">
 <li>Architectural lighting of the villa</li>
 <li>5 crystal imperial chandeliers under the patio porches</li>
@@ -982,7 +1000,7 @@ section:not(#close) div:has(> img) > p{animation:bf-rise 1000ms cubic-bezier(.2,
 </section>
 
 <section id="film-site" data-transition="fade" style="padding:0;background:#1F1F1D">
-<video class="full" style="object-fit:cover" src="a/c218d731c145deb02bc1c43db532f942.mp4" poster="a/68fd5e8d5dc8529151935a05a0ffb382.jpg" aria-label="Film of the site plan becoming Villa Miani and its gardens, with the ceremony set up" muted playsinline webkit-playsinline disablepictureinpicture disableremoteplayback preload="auto"></video>
+<video class="full" style="object-fit:cover" src="a/c218d731c145deb02bc1c43db532f942.mp4" poster="a/68fd5e8d5dc8529151935a05a0ffb382.jpg" aria-label="Film of the site plan becoming Villa Miani and its gardens, with the ceremony set up" muted="" playsinline="" webkit-playsinline="" disablepictureinpicture="" disableremoteplayback="" preload="auto"></video>
 <img class="full vposter" src="a/68fd5e8d5dc8529151935a05a0ffb382.jpg" alt="" aria-hidden="true">
 <div class="shade"></div>
 <div class="overtext"><p class="eyebrow"><span class="enum">14</span> · 3D visualization</p><h2>From plan <i>to villa</i></h2></div>
@@ -1004,7 +1022,7 @@ section:not(#close) div:has(> img) > p{animation:bf-rise 1000ms cubic-bezier(.2,
 </section>
 
 <section id="film-ceremony" data-transition="fade" style="padding:0;background:#1F1F1D">
-<video class="full" style="object-fit:cover" src="a/bd67825a6878523d5cfed23503875fff.mp4" poster="a/74e9c9bbacc1e2182e4e3f354b272385.jpg" aria-label="Film of the ceremony from the white model to the final render, with Rome behind" muted playsinline webkit-playsinline disablepictureinpicture disableremoteplayback preload="auto"></video>
+<video class="full" style="object-fit:cover" src="a/bd67825a6878523d5cfed23503875fff.mp4" poster="a/74e9c9bbacc1e2182e4e3f354b272385.jpg" aria-label="Film of the ceremony from the white model to the final render, with Rome behind" muted="" playsinline="" webkit-playsinline="" disablepictureinpicture="" disableremoteplayback="" preload="auto"></video>
 <img class="full vposter" src="a/74e9c9bbacc1e2182e4e3f354b272385.jpg" alt="" aria-hidden="true">
 <div class="shade"></div>
 <div class="overtext"><p class="eyebrow"><span class="enum">14</span> · 3D visualization</p><h2>The ceremony, <i>from model to render</i></h2></div>
@@ -1061,7 +1079,7 @@ section:not(#close) div:has(> img) > p{animation:bf-rise 1000ms cubic-bezier(.2,
 </section>
 
 <section id="film-daynight" data-transition="fade" style="padding:0;background:#1F1F1D">
-<video class="full" style="object-fit:cover" src="a/049a1d2b73e05680245e8d732774639a.mp4" poster="a/40fa8e7f698678c1bb55ae52c6dfa53e.jpg" aria-label="Film of the dinner plan becoming the courtyard by day, then at night" muted playsinline webkit-playsinline disablepictureinpicture disableremoteplayback preload="auto"></video>
+<video class="full" style="object-fit:cover" src="a/049a1d2b73e05680245e8d732774639a.mp4" poster="a/40fa8e7f698678c1bb55ae52c6dfa53e.jpg" aria-label="Film of the dinner plan becoming the courtyard by day, then at night" muted="" playsinline="" webkit-playsinline="" disablepictureinpicture="" disableremoteplayback="" preload="auto"></video>
 <img class="full vposter" src="a/40fa8e7f698678c1bb55ae52c6dfa53e.jpg" alt="" aria-hidden="true">
 <div class="shade"></div>
 <div class="overtext"><p class="eyebrow"><span class="enum">14</span> · 3D visualization</p><h2>From day <i>to night</i></h2></div>
@@ -1109,7 +1127,7 @@ section:not(#close) div:has(> img) > p{animation:bf-rise 1000ms cubic-bezier(.2,
 </section>
 
 <section id="close" style="padding:0;background:#1F1F1D">
-<video class="full" style="object-fit:cover" src="a/51f99342887f7403a7493e76eb22107d.mp4" poster="a/c577f307d043ec581ef7cb70192cae04.jpg" aria-label="Aerial film of the dinner in the courtyard of Villa Miani at night" muted playsinline webkit-playsinline disablepictureinpicture disableremoteplayback preload="auto"></video>
+<video class="full" style="object-fit:cover" src="a/51f99342887f7403a7493e76eb22107d.mp4" poster="a/c577f307d043ec581ef7cb70192cae04.jpg" aria-label="Aerial film of the dinner in the courtyard of Villa Miani at night" muted="" playsinline="" webkit-playsinline="" disablepictureinpicture="" disableremoteplayback="" preload="auto"></video>
 <img class="full vposter" src="a/c577f307d043ec581ef7cb70192cae04.jpg" alt="" aria-hidden="true">
 <div class="close-veil" style="position:absolute;left:0;top:0;width:1920px;height:1080px;background:rgba(31,31,29,0.35)"></div>
 <img class="close-white" src="a/35cce9ee67a425ee186a5ec5b9a6a456.png" alt="Blooming Eventi logo, wedding and event planner" style="position:absolute;left:610px;top:373px;width:700px;height:333px;object-fit:contain">
@@ -1123,7 +1141,11 @@ section:not(#close) div:has(> img) > p{animation:bf-rise 1000ms cubic-bezier(.2,
 <script>
 const S=[...document.querySelectorAll('#stage>section')],st=document.getElementById('stage');let i=0;
 S.forEach((s,k)=>s.querySelectorAll('.pn').forEach(p=>p.dataset.n=String(k+1).padStart(2,'0')));
-function fit(){const k=Math.min(innerWidth/1920,innerHeight/1080);st.style.transform=`translate(-50%,-50%) scale(${k})`}
+const B=document.body,touch=matchMedia('(hover:none) and (pointer:coarse)').matches;let rot=false;B.classList.toggle('touch',touch);
+const zoomed=()=>window.visualViewport&&visualViewport.scale>1.05;
+function fit(){if(zoomed())return;const W=innerWidth,H=innerHeight,p=H>W;if(!p)rot=false;B.classList.toggle('port',p);B.classList.toggle('land',!p);B.classList.toggle('rot',rot);B.style.setProperty('--h',H+'px');
+ const k=rot?Math.min(H/1920,W/1080):Math.min(W/1920,H/1080);st.style.transform=`translate(-50%,-50%) ${rot?'rotate(90deg) ':''}scale(${k})`}
+addEventListener('orientationchange',()=>setTimeout(fit,300));
 addEventListener('resize',fit);fit();
 function go(n,first){n=Math.max(0,Math.min(S.length-1,n));
  S.forEach(s=>{s.classList.remove('on','fadein');s.querySelectorAll('video').forEach(v=>v.pause())});
@@ -1136,12 +1158,13 @@ addEventListener('keydown',e=>{if(['ArrowRight','ArrowDown',' ','PageDown','Ente
  else if(e.key==='Home')go(0);else if(e.key==='End')go(S.length-1);else if(e.key==='f')fs()});
 document.getElementById('next').onclick=e=>{e.stopPropagation();go(i+1)};
 document.getElementById('prev').onclick=e=>{e.stopPropagation();go(i-1)};
-function fs(){document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen().catch(()=>{})}
+function fs(){if(touch&&innerHeight>innerWidth){rot=!rot;fit();wake();return}if(!document.documentElement.requestFullscreen)return;document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen().catch(()=>{})}
 document.getElementById('fs').onclick=e=>{e.stopPropagation();fs()};
-document.addEventListener('click',e=>{if(e.target.closest('#ui'))return;go(e.clientX>innerWidth*0.33?i+1:i-1)});
-let tx=null;addEventListener('touchstart',e=>{tx=e.touches[0].clientX},{passive:true});
-addEventListener('touchend',e=>{if(tx===null)return;const dx=e.changedTouches[0].clientX-tx;if(Math.abs(dx)>40)go(dx<0?i+1:i-1);tx=null});
-const ui=document.getElementById('ui');let t;addEventListener('mousemove',()=>{ui.classList.add('show');clearTimeout(t);t=setTimeout(()=>ui.classList.remove('show'),2000)});
+document.addEventListener('click',e=>{if(e.target.closest('#ui'))return;if(zoomed())return;go((rot?e.clientY>innerHeight*0.33:e.clientX>innerWidth*0.33)?i+1:i-1)});
+let tx=null;const at=e=>rot?e.clientY:e.clientX;
+addEventListener('touchstart',e=>{tx=e.touches.length>1||zoomed()?null:at(e.touches[0]);wake()},{passive:true});
+addEventListener('touchend',e=>{if(tx===null)return;const dx=at(e.changedTouches[0])-tx;if(Math.abs(dx)>40)go(dx<0?i+1:i-1);tx=null});
+const ui=document.getElementById('ui');let t;function wake(){ui.classList.add('show');clearTimeout(t);t=setTimeout(()=>ui.classList.remove('show'),3000)}addEventListener('mousemove',wake);
 go((parseInt(location.hash.slice(1))||1)-1,true);
 </script>
 </body></html>
