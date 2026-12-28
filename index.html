@@ -543,6 +543,20 @@ body:hover #ui,#ui.show{opacity:.85}
 video::-webkit-media-controls,video::-webkit-media-controls-panel,video::-webkit-media-controls-overlay-play-button,video::-webkit-media-controls-start-playback-button{display:none !important;-webkit-appearance:none !important;opacity:0 !important}
 .vposter{position:absolute;left:0;top:0;width:1920px;height:1080px;object-fit:cover;pointer-events:none;transition:opacity .15s linear}
 .vposter.gone{opacity:0}
+/* photos open with a clean reveal, no fade */
+@keyframes bf-veil{from{clip-path:inset(0 0 100% 0)}to{clip-path:inset(0 0 0 0)}}
+@keyframes bf-side{from{clip-path:inset(0 0 0 100%)}to{clip-path:inset(0 0 0 0)}}
+/* boxes that hold photos don't fade: the photo opens and the text rises, on the box's own timing */
+section:not(#close) div:has(img){animation-name:none !important}
+section:not(#close) div:has(> img) > img{animation:bf-veil 1400ms cubic-bezier(.65,0,.35,1) both !important;animation-delay:inherit !important}
+section:not(#close) div:has(> img) > p{animation:bf-rise 1000ms cubic-bezier(.2,.7,.2,1) both !important;animation-delay:inherit !important}
+#cake > img:first-child{animation-name:bf-side !important}
+#plans img,#plan-dinner img{animation-name:bf-veil !important}
+/* photo covers: shorter zoom */
+.full,.chapter > img:first-child,.cover > img:first-child{animation-duration:2500ms !important}
+/* cropped photos: same reveal, done with a mask because the crop already uses clip-path */
+@keyframes bf-veil-m{from{-webkit-mask-position:0 0;mask-position:0 0;-webkit-mask-size:100% var(--ct);mask-size:100% var(--ct)}to{-webkit-mask-position:0 0;mask-position:0 0;-webkit-mask-size:100% calc(100% - var(--cb));mask-size:100% calc(100% - var(--cb))}}
+@keyframes bf-side-m{from{-webkit-mask-position:100% 0;mask-position:100% 0;-webkit-mask-size:var(--cr) 100%;mask-size:var(--cr) 100%}to{-webkit-mask-position:100% 0;mask-position:100% 0;-webkit-mask-size:calc(100% - var(--cl)) 100%;mask-size:calc(100% - var(--cl)) 100%}}
 </style></head>
 <body>
 <div id="bar"></div>
@@ -846,7 +860,7 @@ video::-webkit-media-controls,video::-webkit-media-controls-panel,video::-webkit
 </section>
 
 <section id="cake" data-transition="fade" style="align-items:flex-end">
-<img src="a/c7d8f592611cb1e8ce18bf186a8bf8ef.webp" alt="White tiered wedding cake with soft folds on a black stand" style="object-position:51.327% 40.234%;animation-name:bf-fade !important;transform-origin:51.327% 40.234%;transform:scale(1.8371);clip-path:inset(18.333% 22.179% 27.233% 23.388%);position:absolute;left:0;top:0;height:1080px;object-fit:cover;width:915px;box-sizing:border-box" data-crop="1.8371 51.327% 40.234%">
+<img src="a/c7d8f592611cb1e8ce18bf186a8bf8ef.webp" alt="White tiered wedding cake with soft folds on a black stand" style="object-position:51.327% 40.234%;--ct:18.333%;--cr:22.179%;--cb:27.233%;--cl:23.388%;-webkit-mask-image:linear-gradient(#000,#000);mask-image:linear-gradient(#000,#000);-webkit-mask-repeat:no-repeat;mask-repeat:no-repeat;animation-name:bf-side-m !important;transform-origin:51.327% 40.234%;transform:scale(1.8371);clip-path:inset(18.333% 22.179% 27.233% 23.388%);position:absolute;left:0;top:0;height:1080px;object-fit:cover;width:915px;box-sizing:border-box" data-crop="1.8371 51.327% 40.234%">
 <div class="col" style="width:760px">
 <div class="head"><p class="eyebrow"><span class="enum">11</span> · Reception &amp; tablescape design</p><h2>The <i>cake</i></h2></div>
 <div class="grid" style="grid-template-columns:220px minmax(0,1fr);gap:24px 32px">
@@ -1083,13 +1097,13 @@ video::-webkit-media-controls,video::-webkit-media-controls-panel,video::-webkit
 <section id="plans" data-transition="fade" style="background:#FFFFFF">
 <div class="head"><p class="eyebrow"><span class="enum">14</span> · Spatial plans</p><h2 style="width:621px;box-sizing:border-box">Ceremony<br>&amp; <i>cocktail</i></h2></div>
 <div class="foot"><p>Heja &amp; Boston · Design proposal</p><p class="pn"></p></div>
-<img src="a/c749a77575b3db8bbe574763f9838dcd.webp" id="780a6922" data-crop="1.1716 58.831% 49.62%" style="object-fit:cover;object-position:58.831% 49.62%;animation-name:bf-fade !important;transform-origin:58.831% 49.62%;transform:scale(1.1716);clip-path:inset(7.268% 6.030% 7.379% 8.617%);position:absolute;top:136px;right:127px;width:1281px;height:769px;filter:contrast(1);box-sizing:border-box">
+<img src="a/c749a77575b3db8bbe574763f9838dcd.webp" id="780a6922" data-crop="1.1716 58.831% 49.62%" style="object-fit:cover;object-position:58.831% 49.62%;--ct:7.268%;--cr:6.030%;--cb:7.379%;--cl:8.617%;-webkit-mask-image:linear-gradient(#000,#000);mask-image:linear-gradient(#000,#000);-webkit-mask-repeat:no-repeat;mask-repeat:no-repeat;animation-name:bf-veil-m !important;transform-origin:58.831% 49.62%;transform:scale(1.1716);clip-path:inset(7.268% 6.030% 7.379% 8.617%);position:absolute;top:136px;right:127px;width:1281px;height:769px;filter:contrast(1);box-sizing:border-box">
 </section>
 
 <section id="plan-dinner" data-transition="fade" style="background:#FFFFFF">
 <div class="head"><p class="eyebrow"><span class="enum">14</span> · Spatial plans</p><h2>The <i>dinner</i></h2></div>
 <div class="foot"><p>Heja &amp; Boston · Design proposal</p><p class="pn"></p></div>
-<img src="a/ed0b173bfbed62cf1a3ab11a3ad6c394.webp" id="30e7041d" data-crop="1.0789 53.907% 46.023%" style="object-fit:cover;object-position:53.907% 46.023%;animation-name:bf-fade !important;transform-origin:53.907% 46.023%;transform:scale(1.0789);clip-path:inset(3.366% 3.371% 3.947% 3.942%);position:absolute; top:122px; right:125px; width:1244.15px; height:779.77px">
+<img src="a/ed0b173bfbed62cf1a3ab11a3ad6c394.webp" id="30e7041d" data-crop="1.0789 53.907% 46.023%" style="object-fit:cover;object-position:53.907% 46.023%;--ct:3.366%;--cr:3.371%;--cb:3.947%;--cl:3.942%;-webkit-mask-image:linear-gradient(#000,#000);mask-image:linear-gradient(#000,#000);-webkit-mask-repeat:no-repeat;mask-repeat:no-repeat;animation-name:bf-veil-m !important;transform-origin:53.907% 46.023%;transform:scale(1.0789);clip-path:inset(3.366% 3.371% 3.947% 3.942%);position:absolute; top:122px; right:125px; width:1244.15px; height:779.77px">
 </section>
 
 <section id="close" style="padding:0;background:#1F1F1D">
